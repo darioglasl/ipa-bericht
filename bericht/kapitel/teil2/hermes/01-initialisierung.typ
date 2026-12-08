@@ -8,7 +8,15 @@
 
 == Ziele und Anforderungen
 
-#todo[Projektziele und Anforderungen festhalten.]
+// A01.1, A01.2: Auftragsanalyse mit Darstellungsmethoden (z. B. Zielstruktur,
+// Use-Case- oder Kontextdiagramm, Anforderungstabelle).
+
+#todo[Projektziele als Zielstruktur und Anforderungen als Tabelle festhalten, jede Anforderung einem Ziel zugeordnet.]
+
+#figure(
+  bild-platzhalter[Kontext- oder Use-Case-Diagramm],
+  caption: [Kontextdiagramm der Lösung],
+)
 
 == Lösungsvarianten und Entscheid
 

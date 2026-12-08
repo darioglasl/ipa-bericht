@@ -2,9 +2,11 @@
 #import "../../metadaten.typ": metadaten
 
 // Leitfaden 3.2: tägliche Notizen mit Datum, 3 bis max. 10 Seiten, keine
-// Minutenabrechnung. Doc7: individuelle Tagesberichte, alle Aktivitäten,
+// Minutenabrechnung. Doc07: individuelle Tagesberichte, alle Aktivitäten,
 // Überzeit, Erfolge und Misserfolge (kritisch hinterfragt) und sämtliche
-// Unterstützung inkl. KI-Nutzung mit Begründung.
+// Unterstützung inkl. KI-Nutzung vollständig aufgelistet und begründet.
+// A10: Rückmeldungen und Vorgaben von Beteiligten dokumentieren (Feld
+// `besprechungen`).
 
 #let tage = ipa-tage(metadaten.zeitraum.von, anzahl: 10)
 
@@ -23,6 +25,7 @@
   hilfestellungen: [Keine.],
   ueberzeit: [Keine.],
   zeitplan: [Im Zeitplan.],
+  besprechungen: [Kick-off mit der VF: offene Fragen zur Aufgabenstellung geklärt, Ergebnis in Kapitel "Präzisierung der Aufgabenstellung" festgehalten.],
   reflexion: [Was ist gut gelaufen, was nicht, und weshalb?],
 )
 

@@ -8,4 +8,5 @@
 
 == Projektabschluss
 
-#todo[Zielerreichung, offene Punkte und Nacharbeiten. Falls keine, begründen.]
+// A05.4, A12.2
+#todo[Zielerreichung, Verbesserungspotential und Nacharbeiten. Falls keine, nachvollziehbar begründen.]

@@ -1,7 +1,8 @@
 // Layout des IPA-Berichts (Kanton Zürich, PK19).
 //
 // Grundlagen:
-//   - Kriterienkatalog QV Informatiker/in EFZ BiVo 2021, V1.2 (Doc1–Doc8, A4, A5, A11)
+//   - Katalog der Beurteilungskriterien IPA Informatiker/in EFZ BiVo 2021,
+//     V1.3, gültig ab 1.11.2025 (Doc01–Doc08, A01, A04, A05, A10–A12)
 //   - QV-Leitfaden IPA der Prüfungskommission 19, Kapitel 3
 
 #import "components.typ": *
@@ -28,7 +29,7 @@
   }
 }
 
-// Gemeinsame Seiten- und Textformatierung für Bericht und Anhang (Doc2, Doc3).
+// Gemeinsame Seiten- und Textformatierung für Bericht und Anhang (Doc02, Doc03).
 #let _basis(
   titel: "",
   kandidat: (:),
@@ -37,11 +38,13 @@
   akzentfarbe: rgb("#1f4e79"),
   body,
 ) = {
+  // Doc03.5: Der Bericht muss digital durchsuchbar sein. Typst erzeugt Text,
+  // nicht Bilder; Text deshalb nie als Screenshot einfügen.
   set document(title: titel, author: kandidat.name, date: auto)
   set text(font: "Libertinus Serif", size: 11pt, lang: "de", region: "ch")
   set par(justify: true, leading: 0.65em, spacing: 1.1em)
 
-  // Doc2.5: Keine Schusterjungen und Hurenkinder.
+  // Doc02.5: Keine Schusterjungen und Hurenkinder.
   set text(costs: (widow: 1000%, orphan: 1000%))
 
   show raw: set text(font: "DejaVu Sans Mono", size: 8.5pt)
@@ -54,7 +57,7 @@
   )
   show link: set text(fill: akzentfarbe.darken(10%))
 
-  // Doc5: Beschriftungen stehen bei allen Abbildungen, Tabellen, Code und
+  // Doc05: Beschriftungen stehen bei allen Abbildungen, Tabellen, Code und
   // KI-Passagen unter dem Inhalt. Tabellen umbrechen über Seiten.
   set table(stroke: 0.5pt + luma(170), inset: 5pt)
   show table: set par(justify: false)
@@ -82,7 +85,7 @@
     }
   }
 
-  // Überschriften (Doc2.3, Doc2.4).
+  // Überschriften (Doc02.3, Doc02.4).
   set heading(numbering: _kapitel-nummer, supplement: [Kapitel])
   show heading: set text(fill: akzentfarbe)
   show heading: set block(above: 1.6em, below: 0.9em)
@@ -111,7 +114,7 @@
   show heading.where(level: 4): set text(size: 12pt)
   show heading.where(level: 5): set text(size: 11pt)
 
-  // Doc3.1: Kopf- und Fusszeile mit Seitennummer, Druckdatum und Name.
+  // Doc03.1: Kopf- und Fusszeile mit Seitennummer, Druckdatum und Name.
   set page(
     paper: "a4",
     margin: (x: 2.5cm, top: 2.8cm, bottom: 2.6cm),
@@ -150,7 +153,7 @@
 /// - `fachrichtung`: "Applikationsentwicklung" oder "Plattformentwicklung".
 /// - `firma`: Dictionary mit `name`, optional `adresse` und `logo` (z. B. `image("bilder/logo.png")`).
 /// - `zeitraum`: Dictionary mit `von` und `bis` (datetime).
-/// - `datum`: Druckdatum (Doc3.1), standardmässig heute.
+/// - `datum`: Druckdatum (Doc03.1), standardmässig heute.
 /// - `akzentfarbe`: Farbe für Überschriften und Tabellenköpfe.
 #let ipa-bericht(
   titel: "",
@@ -214,7 +217,7 @@
     v(0.5fr)
   })
 
-  // --- Inhaltsverzeichnis (Doc3.2) ------------------------------------------
+  // --- Inhaltsverzeichnis (Doc03.2) ------------------------------------------
   {
     show outline.entry.where(level: 1): it => {
       v(1.2em, weak: true)
@@ -230,7 +233,7 @@
   body
 }
 
-/// Beginnt Teil 1 oder Teil 2 des Berichts (Leitfaden 3.2, Doc1.1).
+/// Beginnt Teil 1 oder Teil 2 des Berichts (Leitfaden 3.2, Doc01.1).
 #let teil(nr, titel, beschreibung: none) = {
   heading(level: 1, numbering: none)[Teil #nr: #titel]
   if beschreibung != none {
@@ -239,7 +242,7 @@
   }
 }
 
-/// Kurzfassung am Anfang von Teil 2 (Doc6).
+/// Kurzfassung am Anfang von Teil 2 (Doc06).
 ///
 /// `abschnitte`: 3 bis 4 Paare `(titel, inhalt)`. Die Kurzfassung ist auf eine
 /// A4-Seite begrenzt und enthält keine Grafiken; Verstösse werden markiert.
@@ -247,11 +250,11 @@
   let abschnitte = abschnitte.pos()
   heading(depth: 1, numbering: none)[Kurzfassung]
   if abschnitte.len() < 3 or abschnitte.len() > 4 {
-    todo[Die Kurzfassung soll 3 bis 4 Abschnitte haben (Doc6.4), aktuell #abschnitte.len().]
+    todo[Die Kurzfassung soll 3 bis 4 Abschnitte haben (Doc06.4), aktuell #abschnitte.len().]
   }
   let inhalt = {
-    show image: _ => todo[Keine Grafiken in der Kurzfassung (Doc6.3).]
-    show figure: _ => todo[Keine Grafiken in der Kurzfassung (Doc6.3).]
+    show image: _ => todo[Keine Grafiken in der Kurzfassung (Doc06.3).]
+    show figure: _ => todo[Keine Grafiken in der Kurzfassung (Doc06.3).]
     for (titel, text-inhalt) in abschnitte {
       block(below: 0.5em, sticky: true, context text(fill: _akzent.get(), weight: "bold", titel))
       text-inhalt
@@ -262,23 +265,23 @@
     // Platz für die Überschrift der Kurzfassung abziehen.
     let verfuegbar = groesse.height - 3.2cm
     if measure(block(width: groesse.width, inhalt)).height > verfuegbar {
-      todo[Die Kurzfassung ist länger als eine A4-Seite (Doc6.3).]
+      todo[Die Kurzfassung ist länger als eine A4-Seite (Doc06.3).]
     }
   })
   inhalt
 }
 
 /// Verzeichnisse am Ende von Teil 2: Quellen, Glossar, Abbildungen, Tabellen,
-/// Code und KI-Passagen (Doc3.3, Doc3.4, Leitfaden 3.3). Leere Verzeichnisse
+/// Code und KI-Passagen (Doc03.3, Doc03.4, Leitfaden 3.3). Leere Verzeichnisse
 /// (ausser Quellen und Glossar) werden weggelassen.
 #let verzeichnisse(quellen: none, glossar-eintraege: none) = {
   let titel(t) = heading(level: 2, numbering: none, t)
 
   titel[Quellenverzeichnis]
-  if quellen != none { quellen } else { todo[Quellenverzeichnis fehlt (Doc3.4).] }
+  if quellen != none { quellen } else { todo[Quellenverzeichnis fehlt (Doc03.4).] }
 
   titel[Glossar]
-  if glossar-eintraege != none { glossar(glossar-eintraege) } else { todo[Glossar fehlt (Doc3.3).] }
+  if glossar-eintraege != none { glossar(glossar-eintraege) } else { todo[Glossar fehlt (Doc03.3).] }
 
   let ziele = (
     ([Abbildungen], figure.where(kind: image)),

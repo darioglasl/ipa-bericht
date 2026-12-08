@@ -8,7 +8,7 @@
 #show: ipa-bericht.with(..metadaten)
 
 // Projektmethode für Teil 2: "iperka", "scrum" oder "hermes".
-// Die Struktur von Teil 2 muss der gewählten Methode folgen (Doc1.3).
+// Die Struktur von Teil 2 muss der gewählten Methode folgen (Doc01.3).
 // Die Ordner der nicht gewählten Methoden können gelöscht werden.
 #let methode = "iperka"
 
@@ -33,7 +33,7 @@
   glossar-eintraege: glossar-eintraege,
 )
 
-// --- Anhang (optional, Doc1.1) ----------------------------------------------
+// --- Anhang (optional, Doc01.1) ----------------------------------------------
 // Quellcode und Ergänzungen wie Richtlinien gehören in den Anhang. Dokumente,
 // die im Projekt separat abgegeben würden (z. B. Benutzerhandbuch), kommen
 // in ein separates PDF, siehe anhang.typ.

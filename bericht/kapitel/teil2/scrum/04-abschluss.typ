@@ -10,6 +10,7 @@
 
 #todo[Zusammenfassung aller Testergebnisse.]
 
-== Offene Punkte und Nacharbeiten
+== Verbesserungspotential und Nacharbeiten
 
-#todo[Verbleibende Backlog-Einträge und Nacharbeiten. Falls keine, begründen.]
+// A05.4, A12.2
+#todo[Verbleibende Backlog-Einträge, Verbesserungspotential und Nacharbeiten. Falls keine, nachvollziehbar begründen.]

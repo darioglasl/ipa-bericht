@@ -1,14 +1,15 @@
-# Quellenverzeichnis (Doc3.4) im Hayagriva-Format:
+# Quellenverzeichnis (Doc03.4: vollständig und gültig) im Hayagriva-Format.
+# Gültig heisst: Angaben korrekt, Webquellen erreichbar und mit Abrufdatum.
 # https://github.com/typst/hayagriva/blob/main/docs/file-format.md
 # Im Text zitieren mit @schluessel, z. B. @kriterienkatalog.
 # Auch verwendete interne Betriebsdokumente und Richtlinien aufführen (Leitfaden 3.2).
 
 kriterienkatalog:
   type: report
-  title: Kriterienkatalog Qualifikationsverfahren Informatiker/in EFZ BiVo 2021
-  publisher: ICT-Berufsbildung Schweiz
-  date: 2024-05-01
-  edition: V1.2
+  title: Katalog der Beurteilungskriterien für die individuelle praktische Arbeit (IPA) im Qualifikationsverfahren Informatiker/in EFZ BiVo 2021
+  publisher: Arbeitsgruppe Chefprüfungsexperten
+  date: 2025-11-01
+  edition: V1.3
 
 qv-leitfaden:
   type: report

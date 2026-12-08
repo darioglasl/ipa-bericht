@@ -2,9 +2,17 @@
 
 = Vorbereitung
 
-== Umfeld und Präzisierung der Aufgabenstellung
+// A01.1, A01.2: Auftragsanalyse mit Darstellungsmethoden (z. B. Zielstruktur,
+// Use-Case- oder Kontextdiagramm, Anforderungstabelle).
 
-#todo[Umfeld beschreiben und Aufgabenstellung präzisieren.]
+== Auftragsanalyse
+
+#todo[Umfeld beschreiben, Aufgabenstellung präzisieren und Ziele festhalten.]
+
+#figure(
+  bild-platzhalter[Kontext- oder Use-Case-Diagramm],
+  caption: [Kontextdiagramm der Lösung],
+)
 
 == Product Backlog
 
@@ -20,7 +28,20 @@
 
 == Definition of Done
 
-#todo[Kriterien, wann ein Backlog-Eintrag als erledigt gilt.]
+// A12.3 (agil): Die DoD legt fest, wann eine User Story als abgeschlossen
+// gilt. Die Tests in den Sprints werden gegen diese Kriterien geprüft.
+
+#tabelle(
+  kopf: ([Kürzel], [Kriterium]),
+  spalten: (auto, 1fr),
+  zeilen: (
+    ([AK], [Akzeptanzkriterien der User Story sind erfüllt.]),
+    ([Test], [Automatisierte Tests sind geschrieben und bestehen.]),
+    ([Review], [Code-Review bzw. Kontrolle durch die VF ist erfolgt.]),
+    ([Doku], [Dokumentation ist nachgeführt.]),
+  ),
+  caption: [Definition of Done],
+)
 
 == Lösungsvarianten und Entscheid
 
@@ -28,4 +49,16 @@
 
 == Testkonzept
 
-#todo[Testmethoden, Testumgebung und Abnahmekriterien beschreiben.]
+// A12.1: Testinfrastruktur reproduzierbar beschreiben.
+
+#todo[Testmethoden beschreiben.]
+
+#parameter-tabelle(
+  (
+    ([Testsystem], [Version bzw. Konfiguration], []),
+    ([Testdaten], [Herkunft und Umfang], []),
+    ([Werkzeuge], [Name und Version], []),
+  ),
+  kopf: ([Komponente], [Version bzw. Konfiguration], [Bemerkung]),
+  caption: [Testinfrastruktur],
+)
