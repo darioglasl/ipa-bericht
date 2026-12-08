@@ -8,14 +8,15 @@ kriterienkatalog:
   type: report
   title: Katalog der Beurteilungskriterien für die individuelle praktische Arbeit (IPA) im Qualifikationsverfahren Informatiker/in EFZ BiVo 2021
   publisher: Arbeitsgruppe Chefprüfungsexperten
-  date: 2025-11-01
-  edition: V1.3
+  date: 2026-11-01
+  edition: V1.4
 
 qv-leitfaden:
   type: report
   title: QV-Leitfaden für Informatikerinnen und Informatiker – Individuelle Praktische Arbeit
   publisher: Prüfungskommission 19, Informatikberufe Kanton Zürich
-  date: 2025
+  date: 2026-11
+  edition: Version 2027.4
 
 typst-docs:
   type: web

@@ -22,7 +22,7 @@
     beschreibung: [Verantwortlich für die korrekte Durchführung der IPA und die Leitung des Fachgesprächs.],
   ),
   pkorg: (
-    begriff: "PKOrg",
+    begriff: "PkOrg",
     lang: none,
     beschreibung: [Online-Werkzeug der Prüfungskommission, über das die IPA organisiert und der Bericht abgegeben wird.],
   ),

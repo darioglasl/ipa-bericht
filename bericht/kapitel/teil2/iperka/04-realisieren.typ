@@ -1,6 +1,6 @@
 #import "../../../template/lib.typ": *
 
-// Leitfaden 3.2: System-Beschreibung, gewählte Parameter, Schlüsselstellen von
+// Leitfaden 3.2.2: System-Beschreibung, gewählte Parameter, Schlüsselstellen von
 // Scripts und Programmen mit Erklärungen, aussagekräftige Screenshots
 // (sparsam). Systemeinstellungen so detailliert, dass eine Fachperson das
 // gleiche System aufbauen könnte.

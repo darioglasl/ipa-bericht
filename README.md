@@ -141,7 +141,7 @@ Kapitel werden mit `=` geschrieben. Die Vorlage ordnet sie unter Teil 1 bzw. Tei
 |---|---|
 | `zeitplan(tage:, raster:, aktivitaeten:)` | Gantt-Tabelle mit Soll/Ist im 2- oder 4-h-Raster und Stundensummen. Mit `bild:` wird stattdessen ein extern erstellter Zeitplan eingebunden. |
 | `ipa-tage(start, ausser:)` | IPA-Tage ab Startdatum ohne Wochenenden und ohne die angegebenen Schul- oder Feiertage. |
-| `journaltag(tag:, datum:, ...)` | Tageseintrag im Arbeitsjournal mit den Pflichtfeldern aus Leitfaden 3.2 und Doc07, optional `besprechungen` (A10) und `reflexion`. |
+| `journaltag(tag:, datum:, ...)` | Tageseintrag im Arbeitsjournal mit den Pflichtfeldern aus Leitfaden 3.2.1 und Doc07, optional `besprechungen` (A10) und `reflexion`. |
 | `organigramm(...)`, `rollen-tabelle(...)` | Projektaufbauorganisation. |
 | `kurzfassung((titel, inhalt), ...)` | Kurzfassung. Markiert mehr als eine Seite, weniger als 3 oder mehr als 4 Abschnitte sowie Grafiken. |
 | `bewertungsmatrix(kriterien:, varianten:)` | Gewichtete Bewertung von Lösungsvarianten, die beste Variante wird hervorgehoben. |
@@ -170,7 +170,7 @@ Auf einen Glossar-Eintrag verweist man mit `@schluessel`, zitiert wird ebenfalls
 | A10 Interaktion im Projektteam | Feld `besprechungen` im Arbeitsjournal |
 | A11 Projektaufbauorganisation | `organigramm` (grafische Darstellung) und `rollen-tabelle` in Teil 1 |
 | A12 Testdurchführung | Linear (IPERKA, HERMES): Testinfrastruktur, Testszenarien mit erwarteten Ergebnissen, Testfälle und Testbericht. Agil (Scrum): Definition of Done und `dod-nachweis` pro Sprint. Beide: Verbesserungspotential und Nacharbeiten |
-| Leitfaden 3.3 Quellen, KI | `code(quelle:)`, `ki(...)`, Kapitel „Hilfsmittel und Vorarbeiten“ |
+| Leitfaden 3.3 Quellen, KI | `code(quelle:)`, `ki(...)`, Kapitel „Hilfsmittel und Vorarbeiten“ mit Abschnitt „KI-Nutzung“ (Werkzeug, Zweck, betroffene Kapitel oder Dateien, Prüfung der Ergebnisse) |
 
 Den Inhalt kann die Vorlage nicht prüfen, zum Beispiel Doc04 (schriftliche Brillanz) oder ob Entscheide begründet sind. Die Kommentare in den Kapiteldateien nennen jeweils die Kriterien, die für den Abschnitt gelten.
 
@@ -186,7 +186,7 @@ Es ersetzt eine Datei nur, wenn Seitenzahl und Text erhalten bleiben und sie kle
 
 ## Abgabe
 
-Der Bericht wird als PDF auf PKOrg hochgeladen, ein allfälliger Anhang als einzelnes zusätzliches PDF oder ZIP. Abgabeschluss ist um 18:00 Uhr des letzten IPA-Tages, bei einem Halbtag um 13:00 Uhr (Leitfaden 3.5).
+Der Bericht wird als PDF auf PkOrg hochgeladen. Welche Dateiformate für den Anhang möglich sind, gibt PkOrg beim Upload vor. Bericht und Anhang werden mit „Zwischenspeichern“ gespeichert, danach bestätigt man die selbstständige Ausführung und signiert die Abgabe. Massgebend ist der Zeitpunkt der Signatur: spätestens 18:00 Uhr des letzten IPA-Tages, bei einem Halbtag 13:00 Uhr. Nur zwischengespeicherte Dateien gelten nicht als abgegeben (Leitfaden 3.5).
 
 ## Checkliste vor der Abgabe
 
@@ -199,26 +199,29 @@ Vorlage und Formales:
 - [ ] `grep -rn "todo\[" bericht/kapitel` findet nichts mehr, und es ist kein `bild-platzhalter` übrig.
 - [ ] Der Bericht kompiliert ohne Warnungen.
 - [ ] Alle Abbildungen und Tabellen haben eine Beschriftung, Text ist nicht als Screenshot eingefügt (Doc03.5, Doc05).
-- [ ] Alle verwendeten Fachbegriffe stehen im Glossar, alle Quellen in `bericht/quellen.yml`.
+- [ ] Das Glossar erklärt die IPA-spezifischen Begriffe, keine allgemein bekannten Informatikbegriffe. Alle Quellen, auch interne Betriebsdokumente und Richtlinien, stehen in `bericht/quellen.yml` (Leitfaden 3.2).
 
 Inhalt:
 
 - [ ] Die Kurzfassung hat höchstens eine Seite, 3 bis 4 Abschnitte und keine Grafiken (Doc06).
 - [ ] Das Arbeitsjournal hat für jeden IPA-Tag einen Eintrag mit allen Pflichtfeldern, inklusive Hilfestellungen und KI-Nutzung (Doc07).
 - [ ] Der Zeitplan zeigt Soll und Ist bis zum letzten Tag (A04, A05).
-- [ ] Fremdcode ist mit `code(quelle:)` deklariert, KI-generierte Passagen sind mit `ki(...)` markiert, Vorarbeiten sind im Kapitel „Hilfsmittel und Vorarbeiten“ beschrieben (Leitfaden 3.3).
+- [ ] Fremdcode ist mit `code(quelle:)` deklariert, Vorarbeiten sind im Kapitel „Hilfsmittel und Vorarbeiten“ beschrieben (Leitfaden 3.3).
+- [ ] Der Abschnitt „KI-Nutzung“ nennt pro Werkzeug Zweck, betroffene Kapitel oder Dateien und die Prüfung der Ergebnisse. Wesentliche KI-generierte Teile sind pro Abschnitt mit `ki(...)` oder pro Modul mit `code(quelle:)` gekennzeichnet (Leitfaden 3.3).
+- [ ] Ich kann jeden Teil des Berichts und der Arbeitsergebnisse erklären und begründen, auch KI-generierte (Leitfaden 3.3, Überprüfung der Eigenleistung).
 - [ ] Testbericht (linear) bzw. DoD-Nachweis pro Sprint (agil) ist vollständig (A12).
 - [ ] Das persönliche Fazit enthält die vier verlangten Komponenten (Doc08).
 - [ ] Rechtschreibung und Grammatik sind geprüft, idealerweise von einer zweiten Person (Doc04).
 - [ ] Der Bericht ist gegen die eigenen Kriterien der Aufgabenstellung und den Kriterienkatalog durchgegangen.
 
-Abgabe auf PKOrg:
+Abgabe auf PkOrg:
 
 - [ ] Das finale PDF ist exportiert und durchgesehen: Kopf- und Fusszeile, Seitenzahlen, Verzeichnisse, Querformatseiten.
-- [ ] Der Anhang ist ein einzelnes PDF oder ZIP.
-- [ ] Der Upload ist frühzeitig getestet, Probleme sind spätestens 2 Stunden vor Abgabeschluss der Hauptexpertin oder dem Hauptexperten gemeldet.
-- [ ] Bericht und Anhang sind vor 18:00 Uhr (Halbtag 13:00 Uhr) vollständig hochgeladen, und die hochgeladenen Dateien sind geöffnet und lesbar.
-- [ ] Das Ende der IPA ist in PKOrg mit dem dafür vorgesehenen Häkchen bestätigt (Leitfaden 3.5).
+- [ ] Der Anhang liegt in einem Format vor, das PkOrg beim Upload zulässt.
+- [ ] Die Telefonnummer der Hauptexpertin oder des Hauptexperten ist aus PkOrg („Beteiligte Personen“) notiert.
+- [ ] Der Upload ist frühzeitig getestet, auch aus dem Firmennetz. Probleme sind spätestens 2 Stunden vor Abgabeschluss schriftlich in der PkOrg-History gemeldet, die vorgesetzte Fachkraft ist informiert.
+- [ ] Bericht und Anhang sind hochgeladen und mit „Zwischenspeichern“ gespeichert, die gespeicherten Dateien sind geöffnet und lesbar.
+- [ ] Die selbstständige Ausführung ist bestätigt und die Abgabe vor 18:00 Uhr (Halbtag 13:00 Uhr) signiert, der Status ist „Eingereicht“ (Leitfaden 3.5).
 
 ## Andere Vorlagen
 

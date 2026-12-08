@@ -1,8 +1,8 @@
 // Bausteine für den IPA-Bericht.
 //
 // Die Kommentare verweisen auf die Kriterien im Katalog der
-// Beurteilungskriterien IPA BiVo 2021 (V1.3, z. B. "Doc07") und auf den
-// QV-Leitfaden der PK19 Kanton Zürich.
+// Beurteilungskriterien IPA BiVo 2021 (V1.4, z. B. "Doc07") und auf den
+// QV-Leitfaden der PK19 Kanton Zürich (Version 2027.4).
 
 // Akzentfarbe, wird von `ipa-bericht` gesetzt.
 #let _akzent = state("ipa-akzent", rgb("#1f4e79"))
@@ -140,7 +140,7 @@
 /// Zeitplan mit Soll/Ist-Vergleich als Gantt-Tabelle (A04, A05.2).
 ///
 /// - `tage`: Array der IPA-Tage (siehe `ipa-tage`).
-/// - `raster`: Blocklänge in Stunden (2 oder 4, Leitfaden 3.2).
+/// - `raster`: Blocklänge in Stunden (2 oder 4, Leitfaden 3.2.1).
 /// - `stunden-pro-tag`: Arbeitsstunden pro Tag.
 /// - `aktivitaeten`: Array von Dictionaries:
 ///     `(phase: "Informieren")` erzeugt eine Phasenzeile,
@@ -250,12 +250,12 @@
 }
 
 // ---------------------------------------------------------------------------
-// Teil 1: Arbeitsjournal (Leitfaden 3.2, Doc07)
+// Teil 1: Arbeitsjournal (Leitfaden 3.2.1, Doc07)
 // ---------------------------------------------------------------------------
 
 /// Ein Tageseintrag im Arbeitsjournal.
 ///
-/// Pflichtfelder gemäss Leitfaden 3.2 und Doc07 sind als benannte Argumente
+/// Pflichtfelder gemäss Leitfaden 3.2.1 und Doc07 sind als benannte Argumente
 /// vorgegeben. Hilfestellungen und KI-Nutzung sind vollständig aufzulisten
 /// und zu begründen (Doc07.6). Optional: `besprechungen` (A10) und
 /// `reflexion` (Doc07.5, Misserfolge kritisch hinterfragen). Ein nicht ausgefülltes Pflichtfeld wird als TODO markiert;
@@ -294,7 +294,7 @@
   if besprechungen != none { felder.push(([Besprechungen und Rückmeldungen], besprechungen)) }
   if reflexion != none { felder.push(([Reflexion], reflexion)) }
   // Ein Tageseintrag wird nicht über Seiten getrennt. Bei 3–10 Seiten für
-  // 10 Tage (Leitfaden 3.2) passt ein Eintrag immer auf eine Seite.
+  // 10 Tage (Leitfaden 3.2.1) passt ein Eintrag immer auf eine Seite.
   context {
     let hell = _akzent.get().lighten(90%)
     block(breakable: false, table(
@@ -442,8 +442,9 @@
 // Deklaration von KI-Nutzung (Leitfaden 3.3, A02.3, Doc07.6)
 // ---------------------------------------------------------------------------
 
-/// Markiert eine explizit KI-generierte Passage. Alle Passagen erscheinen
-/// im KI-Verzeichnis.
+/// Markiert eine wesentliche KI-generierte Passage, pro Abschnitt
+/// (Leitfaden 3.3). Alle Passagen erscheinen im KI-Verzeichnis. Die
+/// Übersicht pro Werkzeug steht im Abschnitt „KI-Nutzung“ in Teil 1.
 #let ki(werkzeug: none, zweck: none, body) = figure(
   kind: "ki",
   supplement: [KI-Passage],
