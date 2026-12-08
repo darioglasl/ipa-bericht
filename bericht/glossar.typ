@@ -1,4 +1,4 @@
-// Glossar (Doc3.3). Wird automatisch alphabetisch sortiert.
+// Glossar (Doc03.3). Wird automatisch alphabetisch sortiert.
 //
 // Nur IPA-spezifische Fachbegriffe und Abkürzungen aufnehmen, keine allgemein
 // bekannten Informatik-Begriffe (Leitfaden 3.2). Die Erklärungen richten sich

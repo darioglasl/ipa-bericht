@@ -1,6 +1,6 @@
 # IPA-Bericht – Typst-Vorlage (Kanton Zürich)
 
-Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Sie setzt die formalen Anforderungen aus dem Kriterienkatalog V1.2 und dem QV-Leitfaden der Prüfungskommission 19 um. Die Referenzdokumente liegen in `docs/`.
+Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Sie setzt die formalen Anforderungen aus dem Katalog der Beurteilungskriterien V1.3 (gültig ab 1.11.2025) und dem QV-Leitfaden der Prüfungskommission 19 um. Die Referenzdokumente liegen in `docs/`.
 
 ## Verwendung
 
@@ -46,11 +46,12 @@ Kapitel werden mit `=` geschrieben. Die Vorlage ordnet sie unter Teil 1 bzw. Tei
 |---|---|
 | `zeitplan(tage:, raster:, aktivitaeten:)` | Gantt-Tabelle mit Soll/Ist im 2- oder 4-h-Raster und Stundensummen. Mit `bild:` wird stattdessen ein extern erstellter Zeitplan eingebunden. |
 | `ipa-tage(start, ausser:)` | IPA-Tage ab Startdatum ohne Wochenenden und ohne die angegebenen Schul- oder Feiertage. |
-| `journaltag(tag:, datum:, ...)` | Tageseintrag im Arbeitsjournal mit den Pflichtfeldern aus Leitfaden 3.2 und Doc7. |
+| `journaltag(tag:, datum:, ...)` | Tageseintrag im Arbeitsjournal mit den Pflichtfeldern aus Leitfaden 3.2 und Doc07, optional `besprechungen` (A10) und `reflexion`. |
 | `organigramm(...)`, `rollen-tabelle(...)` | Projektaufbauorganisation. |
 | `kurzfassung((titel, inhalt), ...)` | Kurzfassung. Markiert mehr als eine Seite, weniger als 3 oder mehr als 4 Abschnitte sowie Grafiken. |
 | `bewertungsmatrix(kriterien:, varianten:)` | Gewichtete Bewertung von Lösungsvarianten, die beste Variante wird hervorgehoben. |
 | `testfall(...)` | Testfall mit Testschritten, Resultat und Status. |
+| `dod-nachweis(kriterien:, eintraege:)` | Prüfung der User Stories gegen die Definition of Done bei agilem Vorgehen (A12). |
 | `code(caption:, quelle:)[...]` | Code-Ausschnitt. Mit `quelle:` wird Fremdcode deklariert. |
 | `parameter-tabelle(...)`, `tabelle(...)` | Tabellen mit hervorgehobener Kopfzeile, die über Seiten umbrechen. |
 | `ki(werkzeug:, zweck:)[...]` | Markiert eine KI-generierte Passage. Alle Passagen erscheinen in einem eigenen Verzeichnis. |
@@ -62,18 +63,31 @@ Auf einen Glossar-Eintrag verweist man mit `@schluessel`, zitiert wird ebenfalls
 
 | Kriterium | Umsetzung |
 |---|---|
-| Doc1 Gliederung | Teil 1 und Teil 2 mit einem gemeinsamen Inhaltsverzeichnis, Anhang im Bericht oder als separates PDF, Kapitelgerüst in Teil 2 je Projektmethode |
-| Doc2 Gestaltung | Einheitliche Formatierung, Schutz vor Schusterjungen und Hurenkindern, Überschriften bleiben beim folgenden Text |
-| Doc3 Formale Vollständigkeit | Kopf- und Fusszeile mit Seitenzahl, Druckdatum und Namen, Inhaltsverzeichnis, sortiertes Glossar, Quellenverzeichnis mit allen Einträgen aus `quellen.yml` |
-| Doc5 Abbildungen | Beschriftungen, Verzeichnisse, Zeitplan im Querformat |
-| Doc6 Kurzfassung | `kurzfassung` mit Prüfung auf Länge, Anzahl Abschnitte und Grafiken |
-| Doc7 Arbeitsjournal | `journaltag` mit Pflichtfeldern und Feld für Hilfestellungen inkl. KI |
-| Doc8 Persönliches Fazit | Kapitel mit den vier verlangten Komponenten |
-| A4, A5 Zeitplan | `zeitplan` mit Datumsachse, Raster, Phasen der Methode und Soll/Ist-Vergleich |
-| A11 Projektaufbauorganisation | `organigramm` und `rollen-tabelle` |
+| Doc01 Gliederung | Teil 1 und Teil 2 mit einem gemeinsamen Inhaltsverzeichnis, Anhang im Bericht oder als separates PDF, Kapitelgerüst in Teil 2 je Projektmethode |
+| Doc02 Gestaltung | Einheitliche Formatierung, Schutz vor Schusterjungen und Hurenkindern, Überschriften bleiben beim folgenden Text |
+| Doc03 Formale Anforderungen | Kopf- und Fusszeile mit Seitenzahl, Druckdatum und Namen, Inhaltsverzeichnis, sortiertes Glossar, Quellenverzeichnis mit allen Einträgen aus `quellen.yml`. Das von Typst erzeugte PDF ist durchsuchbar (Doc03.5), solange Text nicht als Screenshot eingefügt wird. |
+| Doc05 Abbildungen | Beschriftungen, Verzeichnisse, Zeitplan im Querformat |
+| Doc06 Kurzfassung | `kurzfassung` mit Prüfung auf Länge, Anzahl Abschnitte und Grafiken |
+| Doc07 Arbeitsjournal | `journaltag` mit Pflichtfeldern und Feld für Hilfestellungen inkl. KI |
+| A01 Auftragsanalyse | Teil 2: Auftragsanalyse mit Zielstruktur, Kontextdiagramm und Anforderungstabelle; Teil 1: begründete Wahl der Projektmethode |
+| Doc08 Persönliches Fazit | Kapitel mit den vier verlangten Komponenten |
+| A04, A05 Zeitplan | `zeitplan` mit Datumsachse, Raster, Phasen der Methode und Soll/Ist-Vergleich |
+| A10 Interaktion im Projektteam | Feld `besprechungen` im Arbeitsjournal |
+| A11 Projektaufbauorganisation | `organigramm` (grafische Darstellung) und `rollen-tabelle` in Teil 1 |
+| A12 Testdurchführung | Linear (IPERKA, HERMES): Testinfrastruktur, Testszenarien mit erwarteten Ergebnissen, Testfälle und Testbericht. Agil (Scrum): Definition of Done und `dod-nachweis` pro Sprint. Beide: Verbesserungspotential und Nacharbeiten |
 | Leitfaden 3.3 Quellen, KI | `code(quelle:)`, `ki(...)`, Kapitel „Hilfsmittel und Vorarbeiten“ |
 
-Den Inhalt kann die Vorlage nicht prüfen, zum Beispiel Doc4 (schriftliche Brillanz) oder ob Entscheide begründet sind. Die Kommentare in den Kapiteldateien nennen jeweils die Kriterien, die für den Abschnitt gelten.
+Den Inhalt kann die Vorlage nicht prüfen, zum Beispiel Doc04 (schriftliche Brillanz) oder ob Entscheide begründet sind. Die Kommentare in den Kapiteldateien nennen jeweils die Kriterien, die für den Abschnitt gelten.
+
+## Referenzdokumente
+
+Die PDFs in `docs/` werden einheitlich komprimiert (Graustufen, Bilder 100 dpi, Text bleibt durchsuchbar). Dafür gibt es den Claude-Code-Skill `pdf-dokumente-komprimieren` unter `.claude/skills/`. Das Skript lässt sich auch direkt ausführen:
+
+```sh
+.claude/skills/pdf-dokumente-komprimieren/komprimieren.sh docs/<datei>.pdf
+```
+
+Es ersetzt eine Datei nur, wenn Seitenzahl und Text erhalten bleiben und sie kleiner wird.
 
 ## Abgabe
 

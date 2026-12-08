@@ -12,7 +12,10 @@
 
 == Testkonzept
 
-#todo[Testmethoden, Testumgebung und Abnahmekriterien.]
+// A12.1, A12.3 (linear): Testinfrastruktur reproduzierbar beschreiben,
+// Testszenarien mit erwarteten Ergebnissen festlegen.
+
+#todo[Testmethoden, Testinfrastruktur (z. B. mit `parameter-tabelle`) und Testszenarien mit erwarteten Ergebnissen.]
 
 == Meilenstein: Konzeptfreigabe
 

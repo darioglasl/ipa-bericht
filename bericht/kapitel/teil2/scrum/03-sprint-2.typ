@@ -12,7 +12,15 @@
 
 == Tests
 
-#todo[Testfälle mit `testfall` dokumentieren.]
+// A12.4 (agil): Tests auf Basis der DoD durchführen und dokumentieren.
+
+#dod-nachweis(
+  kriterien: ([AK], [Test], [Review], [Doku]),
+  eintraege: (
+    (id: [US-02], titel: [Als ... möchte ich ...], erfuellt: (true, true, true, false), bemerkung: [Dokumentation in Sprint 3 nachgeführt.]),
+  ),
+  caption: [Nachweis gegen die Definition of Done, Sprint 2],
+)
 
 == Sprint Review
 

@@ -1,6 +1,8 @@
 #import "../../../template/lib.typ": *
 
-// Leitfaden 3.2: Testmethoden, Testdrehbuch, Testberichte.
+// Leitfaden 3.2: Testmethoden, Testdrehbuch, Testberichte. A12.4 (linear):
+// Tests auf Basis der Testszenarien durchführen, Ergebnisse korrekt und
+// übersichtlich dokumentieren.
 
 = Kontrollieren
 
@@ -9,7 +11,7 @@
 #testfall(
   id: "T-01",
   titel: [Beispieltestfall],
-  anforderung: [A-01],
+  anforderung: [AF-01],
   vorbedingung: [System ist installiert und erreichbar.],
   schritte: ([Schritt 1], [Schritt 2]),
   erwartet: [Erwartetes Resultat.],
@@ -22,7 +24,7 @@
 #testfall(
   id: "T-02",
   titel: [Weiterer Testfall],
-  anforderung: [A-02],
+  anforderung: [AF-02],
   schritte: ([Schritt 1],),
   erwartet: [Erwartetes Resultat.],
   status: "offen",

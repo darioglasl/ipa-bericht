@@ -1,7 +1,9 @@
 #import "../../template/lib.typ": *
 
-// A11: Rollen passend zur Projektmethode identifizieren (A11.2), prägnant
-// beschreiben (A11.3) und die Abhängigkeiten darstellen (A11.4).
+// A11: Rollen passend zur Projektmethode identifizieren (A11.1), korrekt und
+// verständlich beschreiben (A11.2) und grafisch darstellen, z. B. als
+// Organigramm, vollständig und mit korrekten Abhängigkeiten (A11.3). Der
+// Nachweis gehört in Teil 1 (A11.4).
 
 = Projektaufbauorganisation
 

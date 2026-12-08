@@ -1,6 +1,6 @@
 #import "../../template/lib.typ": *
 
-// Doc1.1: Quellcode und Ergänzungen wie Richtlinien sind Bestandteil des
+// Doc01.1: Quellcode und Ergänzungen wie Richtlinien sind Bestandteil des
 // Anhangs. Längeren Quellcode mit raw(read(...)) einbinden.
 
 = Quellcode

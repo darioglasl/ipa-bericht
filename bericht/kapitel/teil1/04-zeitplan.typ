@@ -1,16 +1,16 @@
 #import "../../template/lib.typ": *
 #import "../../metadaten.typ": metadaten
 
-// A4: Zeitplan in Teil 1, übersichtlich, nach Projektmethode strukturiert,
+// A04: Zeitplan in Teil 1, übersichtlich, nach Projektmethode strukturiert,
 // Zeitachse mit Datum und vernünftiger Granularität, IPA-Zeitvorgabe korrekt.
-// A5.2: Soll/Ist-Vergleich. Leitfaden 3.2: max. 2 Seiten, 2- oder 4-h-Raster.
+// A05.2: Soll/Ist-Vergleich. Leitfaden 3.2: max. 2 Seiten, 2- oder 4-h-Raster.
 
 // IPA-Tage ab Startdatum. Schultage und Feiertage in `ausser` eintragen,
 // Wochenenden werden automatisch übersprungen.
 #let tage = ipa-tage(metadaten.zeitraum.von, anzahl: 10, ausser: ())
 
 // Der Zeitplan steht im Querformat, damit 10 Tage im 2- oder 4-h-Raster
-// lesbar bleiben (Doc5.1).
+// lesbar bleiben (Doc05.1).
 #set page(flipped: true)
 = Zeitplan
 
@@ -51,6 +51,6 @@ Der Zeitplan ist nach den Phasen der Projektmethode gegliedert. Pro Aktivität z
 
 == Soll/Ist-Vergleich
 
-// A5.2–A5.4: Abweichungen, Risiken, Korrekturmassnahmen, nicht erreichte Ziele.
+// A05.2–A05.4: Abweichungen, Risiken, Korrekturmassnahmen, nicht erreichte Ziele.
 
 #todo[Wesentliche Abweichungen zwischen Soll und Ist erläutern, aufgetretene Risiken und die Reaktion darauf beschreiben sowie nicht erreichte Ziele und Nacharbeiten nennen. Gibt es keine, dies begründen.]

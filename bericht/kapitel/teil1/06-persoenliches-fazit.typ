@@ -1,6 +1,6 @@
 #import "../../template/lib.typ": *
 
-// Doc8: Herausforderungen, Lernerfahrung, Entwicklungsperspektiven (was beim
+// Doc08: Herausforderungen, Lernerfahrung, Entwicklungsperspektiven (was beim
 // nächsten ähnlichen Projekt besser oder anders gemacht wird) und Beurteilung
 // des Erfolgs, objektiv dargestellt.
 

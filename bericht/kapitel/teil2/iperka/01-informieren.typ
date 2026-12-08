@@ -1,8 +1,11 @@
 #import "../../../template/lib.typ": *
 
-// A1: Auftragsanalyse. A2: Informations-Recherche (fehlende Informationen
+// A01.1, A01.2: Projektauftrag analysieren und die Erkenntnisse mit
+// geeigneten Darstellungsmethoden dokumentieren (z. B. Zielstruktur,
+// Use-Case- oder Kontextdiagramm, Anforderungstabelle); sie sind die
+// Grundlage, um die Projektziele zu verfolgen. A02: Informations-Recherche (fehlende Informationen
 // systematisch recherchieren, keine allgemein bekannten Sachverhalte
-// wiedergeben, Quellen und KI deklarieren). A3: Aufbereitung mit Grafiken,
+// wiedergeben, Quellen und KI deklarieren). A03: Aufbereitung mit Grafiken,
 // Diagrammen und Tabellen.
 
 = Informieren
@@ -16,21 +19,44 @@
   caption: [Systemumgebung],
 )
 
-== Präzisierung der Aufgabenstellung
+== Auftragsanalyse
+
+=== Präzisierung der Aufgabenstellung
 
 #todo[Unklare Punkte der Aufgabenstellung präzisieren. Welche Annahmen wurden getroffen und mit wem abgesprochen?]
 
-== Anforderungen
-
-// AE: fachliche und technische Anforderungen (G1). PE: Anforderungen an
-// Infrastruktur und Dienste.
+=== Zielstruktur
 
 #tabelle(
-  kopf: ([ID], [Anforderung], [Priorität], [Quelle]),
-  spalten: (auto, 1fr, auto, auto),
+  kopf: ([ID], [Ziel], [Messgrösse bzw. Abnahmekriterium], [Bezug zur Aufgabenstellung]),
+  spalten: (auto, 1fr, 1fr, auto),
   zeilen: (
-    ([A-01], [Beschreibung der Anforderung], [Muss], [Aufgabenstellung]),
-    ([A-02], [Beschreibung der Anforderung], [Kann], [Abklärung mit VF]),
+    ([Z-01], [Ziel aus der Aufgabenstellung], [Woran die Zielerreichung gemessen wird], [Detaillierte Aufgabenstellung]),
+    ([Z-02], [Weiteres Ziel], [Messgrösse], [Präzisierung mit VF]),
+  ),
+  caption: [Zielstruktur],
+)
+
+=== Kontext
+
+#figure(
+  bild-platzhalter[Kontext- oder Use-Case-Diagramm],
+  caption: [Kontextdiagramm der Lösung],
+)
+
+#todo[Systemgrenze, Akteure und Schnittstellen im Diagramm erklären.]
+
+=== Anforderungen
+
+// AE: fachliche und technische Anforderungen (G01). PE: Anforderungen an
+// Infrastruktur und Dienste. Jede Anforderung einem Ziel zuordnen.
+
+#tabelle(
+  kopf: ([ID], [Anforderung], [Ziel], [Priorität], [Quelle]),
+  spalten: (auto, 1fr, auto, auto, auto),
+  zeilen: (
+    ([AF-01], [Beschreibung der Anforderung], [Z-01], [Muss], [Aufgabenstellung]),
+    ([AF-02], [Beschreibung der Anforderung], [Z-02], [Kann], [Abklärung mit VF]),
   ),
   caption: [Anforderungen],
 )

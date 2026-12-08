@@ -1,7 +1,8 @@
 // Bausteine für den IPA-Bericht.
 //
-// Die Kommentare verweisen auf die Kriterien im Kriterienkatalog QV BiVo 2021
-// (V1.2, z. B. "Doc7") und auf den QV-Leitfaden der PK19 Kanton Zürich.
+// Die Kommentare verweisen auf die Kriterien im Katalog der
+// Beurteilungskriterien IPA BiVo 2021 (V1.3, z. B. "Doc07") und auf den
+// QV-Leitfaden der PK19 Kanton Zürich.
 
 // Akzentfarbe, wird von `ipa-bericht` gesetzt.
 #let _akzent = state("ipa-akzent", rgb("#1f4e79"))
@@ -59,7 +60,7 @@
 // Teil 1: Projektaufbauorganisation (A11)
 // ---------------------------------------------------------------------------
 
-/// Tabelle der Rollen mit Aufgaben und Verantwortung (A11.2, A11.3).
+/// Tabelle der Rollen mit Aufgaben und Verantwortung (A11.1, A11.2).
 ///
 /// `rollen`: Array von Dictionaries mit `rolle`, `person` und `aufgaben`.
 #let rollen-tabelle(rollen, caption: [Rollen, Aufgaben und Verantwortung]) = figure(
@@ -72,7 +73,8 @@
   ),
 )
 
-/// Einfaches Organigramm mit Ebenen von oben nach unten (A11.4).
+/// Organigramm mit Ebenen von oben nach unten. A11.3 verlangt eine grafische
+/// Darstellung der Projektaufbauorganisation.
 ///
 /// `ebenen`: Array von Ebenen, jede Ebene ist ein Array von Paaren
 /// `(rolle, name)`. Zwischen den Ebenen wird eine Verbindungslinie gezeichnet.
@@ -95,7 +97,7 @@
 })
 
 // ---------------------------------------------------------------------------
-// Teil 1: Zeitplan (A4, A5)
+// Teil 1: Zeitplan (A04, A05)
 // ---------------------------------------------------------------------------
 
 /// Liefert die IPA-Arbeitstage ab `start`. Wochenenden und die Daten in
@@ -135,7 +137,7 @@
   res
 }
 
-/// Zeitplan mit Soll/Ist-Vergleich als Gantt-Tabelle (A4, A5.2).
+/// Zeitplan mit Soll/Ist-Vergleich als Gantt-Tabelle (A04, A05.2).
 ///
 /// - `tage`: Array der IPA-Tage (siehe `ipa-tage`).
 /// - `raster`: Blocklänge in Stunden (2 oder 4, Leitfaden 3.2).
@@ -248,13 +250,15 @@
 }
 
 // ---------------------------------------------------------------------------
-// Teil 1: Arbeitsjournal (Leitfaden 3.2, Doc7)
+// Teil 1: Arbeitsjournal (Leitfaden 3.2, Doc07)
 // ---------------------------------------------------------------------------
 
 /// Ein Tageseintrag im Arbeitsjournal.
 ///
-/// Pflichtfelder gemäss Leitfaden 3.2 und Doc7 sind als benannte Argumente
-/// vorgegeben. Ein nicht ausgefülltes Pflichtfeld wird als TODO markiert;
+/// Pflichtfelder gemäss Leitfaden 3.2 und Doc07 sind als benannte Argumente
+/// vorgegeben. Hilfestellungen und KI-Nutzung sind vollständig aufzulisten
+/// und zu begründen (Doc07.6). Optional: `besprechungen` (A10) und
+/// `reflexion` (Doc07.5, Misserfolge kritisch hinterfragen). Ein nicht ausgefülltes Pflichtfeld wird als TODO markiert;
 /// trifft ein Punkt nicht zu, schreibt man das explizit (z. B. `[Keine.]`).
 #let journaltag(
   tag: none,
@@ -266,6 +270,7 @@
   hilfestellungen: none,
   ueberzeit: none,
   zeitplan: none,
+  besprechungen: none,
   reflexion: none,
 ) = {
   let titel = {
@@ -284,6 +289,9 @@
     ([Nacht-, Wochenend- und Überzeitarbeit], feld(ueberzeit)),
     ([Vergleich mit Zeitplan], feld(zeitplan)),
   )
+  // A10: Informationen und Rückmeldungen von VF, Experten und weiteren
+  // Beteiligten dokumentieren und ihre Umsetzung nachweisen.
+  if besprechungen != none { felder.push(([Besprechungen und Rückmeldungen], besprechungen)) }
   if reflexion != none { felder.push(([Reflexion], reflexion)) }
   // Ein Tageseintrag wird nicht über Seiten getrennt. Bei 3–10 Seiten für
   // 10 Tage (Leitfaden 3.2) passt ein Eintrag immer auf eine Seite.
@@ -404,8 +412,34 @@
   )
 }
 
+/// Nachweis der Tests gegen die Definition of Done bei agilem Vorgehen
+/// (A12.3, A12.4 agil).
+///
+/// - `kriterien`: Array der DoD-Kriterien (Kurztext).
+/// - `eintraege`: Array von Dictionaries mit `id`, `titel`, `erfuellt`
+///   (Array von bool, eines pro Kriterium) und optional `bemerkung`.
+#let dod-nachweis(kriterien: (), eintraege: (), caption: [Nachweis gegen die Definition of Done]) = figure(
+  caption: caption,
+  kind: table,
+  context {
+    let hell = _akzent.get().lighten(80%)
+    let marke(ok) = if ok { text(fill: green.darken(20%), weight: "bold")[✓] } else {
+      text(fill: red.darken(10%), weight: "bold")[✗]
+    }
+    table(
+      columns: (auto, 1fr) + (auto,) * kriterien.len() + (1fr,),
+      align: (x, _) => if x < 2 or x == kriterien.len() + 2 { left } else { center },
+      fill: (_, y) => if y == 0 { hell },
+      table.header(strong[ID], strong[User Story], ..kriterien.map(strong), strong[Bemerkung]),
+      ..eintraege
+        .map(e => (e.id, e.titel, ..e.erfuellt.map(marke), e.at("bemerkung", default: [])))
+        .flatten(),
+    )
+  },
+)
+
 // ---------------------------------------------------------------------------
-// Deklaration von KI-Nutzung (Leitfaden 3.3, A2.3, Doc7.6)
+// Deklaration von KI-Nutzung (Leitfaden 3.3, A02.3, Doc07.6)
 // ---------------------------------------------------------------------------
 
 /// Markiert eine explizit KI-generierte Passage. Alle Passagen erscheinen
@@ -423,7 +457,7 @@
 )
 
 // ---------------------------------------------------------------------------
-// Glossar (Doc3.3)
+// Glossar (Doc03.3)
 // ---------------------------------------------------------------------------
 
 // Sortierschlüssel mit Umlauten, damit "Ä" bei "A" eingeordnet wird.
