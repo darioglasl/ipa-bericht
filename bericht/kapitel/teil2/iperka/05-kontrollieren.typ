@@ -1,4 +1,4 @@
-#import "../../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // Leitfaden 3.2.2: Testmethoden, Testdrehbuch, Testberichte. A12.4 (linear):
 // Tests auf Basis der Testszenarien durchführen, Ergebnisse korrekt und

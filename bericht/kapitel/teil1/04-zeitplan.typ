@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 #import "../../metadaten.typ": metadaten
 
 // A04: Zeitplan in Teil 1, übersichtlich, nach Projektmethode strukturiert,

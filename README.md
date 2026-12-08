@@ -5,24 +5,24 @@
 
 Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Die offiziellen Informationen und die aktuellen Dokumente stellt die Prüfungskommission 19 auf ihrer Seite [Informatiker/in EFZ](https://www.pk19.ch/informatiker-in-efz-api/) bereit.
 
-Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
+Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](https://github.com/darioglasl/ipa-bericht/tree/main/docs) liegen:
 
-- [Katalog der Beurteilungskriterien für die IPA, Version 1.4 (gültig ab 1.11.2026)](docs/Kriterienkatalog_QV_BiVO2021_DE_v14.pdf)
-- [QV-Leitfaden für Informatikerinnen und Informatiker, Version 2027.4, Prüfungskommission 19](docs/QV_Leitfaden_INF_2027v4.pdf)
-- [Informationsveranstaltung QV 2026 IPA, Version 4.12.2025](docs/Info_QV2026_20251204.pdf)
-- [Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung](docs/Informatiker-EFZ_Ausfuehrungsbestimmungen_QV.pdf)
-- [Verordnung des SBFI über die berufliche Grundbildung Informatiker/in EFZ (BiVo 2021)](docs/Informatiker-EFZ_BiVo21.pdf)
-- [Bildungsplan Informatiker/in EFZ](docs/Bildungsplan_Informatikerin21.pdf)
+- [Katalog der Beurteilungskriterien für die IPA, Version 1.4 (gültig ab 1.11.2026)](https://github.com/darioglasl/ipa-bericht/blob/main/docs/Kriterienkatalog_QV_BiVO2021_DE_v14.pdf)
+- [QV-Leitfaden für Informatikerinnen und Informatiker, Version 2027.4, Prüfungskommission 19](https://github.com/darioglasl/ipa-bericht/blob/main/docs/QV_Leitfaden_INF_2027v4.pdf)
+- [Informationsveranstaltung QV 2026 IPA, Version 4.12.2025](https://github.com/darioglasl/ipa-bericht/blob/main/docs/Info_QV2026_20251204.pdf)
+- [Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung](https://github.com/darioglasl/ipa-bericht/blob/main/docs/Informatiker-EFZ_Ausfuehrungsbestimmungen_QV.pdf)
+- [Verordnung des SBFI über die berufliche Grundbildung Informatiker/in EFZ (BiVo 2021)](https://github.com/darioglasl/ipa-bericht/blob/main/docs/Informatiker-EFZ_BiVo21.pdf)
+- [Bildungsplan Informatiker/in EFZ](https://github.com/darioglasl/ipa-bericht/blob/main/docs/Bildungsplan_Informatikerin21.pdf)
 
 ## Beispiel
 
-[**Beispiel-PDF ansehen**](beispiel/ipa-bericht-beispiel.pdf) – so sieht der Bericht aus, wenn man die Vorlage unverändert kompiliert (IPERKA, Fachrichtung Applikationsentwicklung). Rote `TODO`-Markierungen zeigen die Stellen, die man selbst ausfüllt.
+[**Beispiel-PDF ansehen**](https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf) – so sieht der Bericht aus, wenn man die Vorlage unverändert kompiliert (IPERKA, Fachrichtung Applikationsentwicklung). Rote `TODO`-Markierungen zeigen die Stellen, die man selbst ausfüllt.
 
 <table>
   <tr>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-titelblatt.png" alt="Titelblatt"></a></td>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-inhaltsverzeichnis.png" alt="Inhaltsverzeichnis mit Teil 1 und Teil 2"></a></td>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-projektaufbauorganisation.png" alt="Projektaufbauorganisation mit Organigramm und Rollentabelle"></a></td>
+    <td><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-titelblatt.png" alt="Titelblatt"></a></td>
+    <td><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-inhaltsverzeichnis.png" alt="Inhaltsverzeichnis mit Teil 1 und Teil 2"></a></td>
+    <td><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-projektaufbauorganisation.png" alt="Projektaufbauorganisation mit Organigramm und Rollentabelle"></a></td>
   </tr>
   <tr>
     <td align="center">Titelblatt</td>
@@ -30,9 +30,9 @@ Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
     <td align="center">Projektaufbauorganisation</td>
   </tr>
   <tr>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-ki-nutzung.png" alt="Vorgehen mit Hilfsmitteln und Tabelle zur KI-Nutzung"></a></td>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-arbeitsjournal.png" alt="Arbeitsjournal mit Tageseinträgen"></a></td>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-bewertungsmatrix.png" alt="Bewertungsmatrix der Lösungsvarianten"></a></td>
+    <td><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-ki-nutzung.png" alt="Vorgehen mit Hilfsmitteln und Tabelle zur KI-Nutzung"></a></td>
+    <td><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-arbeitsjournal.png" alt="Arbeitsjournal mit Tageseinträgen"></a></td>
+    <td><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-bewertungsmatrix.png" alt="Bewertungsmatrix der Lösungsvarianten"></a></td>
   </tr>
   <tr>
     <td align="center">Hilfsmittel und KI-Nutzung</td>
@@ -40,8 +40,8 @@ Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
     <td align="center">Bewertungsmatrix</td>
   </tr>
   <tr>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-realisieren.png" alt="Realisieren mit Code-Ausschnitt, Parametertabelle und KI-Passage"></a></td>
-    <td colspan="2"><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-zeitplan.png" alt="Zeitplan im Querformat mit Soll/Ist-Vergleich"></a></td>
+    <td><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-realisieren.png" alt="Realisieren mit Code-Ausschnitt, Parametertabelle und KI-Passage"></a></td>
+    <td colspan="2"><a href="https://github.com/darioglasl/ipa-bericht/blob/main/beispiel/ipa-bericht-beispiel.pdf"><img src="https://raw.githubusercontent.com/darioglasl/ipa-bericht/main/beispiel/vorschau-zeitplan.png" alt="Zeitplan im Querformat mit Soll/Ist-Vergleich"></a></td>
   </tr>
   <tr>
     <td align="center">Realisieren</td>
@@ -49,13 +49,34 @@ Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
   </tr>
 </table>
 
-Nach Änderungen an der Vorlage werden PDF und Vorschaubilder mit `beispiel/erzeugen.sh` neu erzeugt.
+Nach Änderungen an der Vorlage werden PDF, Vorschaubilder und Thumbnail mit `beispiel/erzeugen.sh` neu erzeugt.
 
 ## Verwendung
 
 Die Vorlage ist mit [Typst](https://typst.app/docs/) 0.15.1 und Tinymist 0.15.14 getestet. Sie verwendet nur Schriften, die mit Typst ausgeliefert werden.
 
-Alle Dateien des Berichts liegen im Ordner `bericht/`. Der Bericht lässt sich über die Kommandozeile oder in Visual Studio Code erzeugen.
+Die Vorlage besteht aus dem Paket `@preview/limmat-ipa` (Layout und Bausteine in `src/`) und dem Gerüst des Berichts in `bericht/`, das jede Datei des Berichts mit `#import "@preview/limmat-ipa:0.1.0": *` einbindet.
+
+### Neues Projekt mit `typst init`
+
+```sh
+typst init @preview/limmat-ipa:0.1.0 meine-ipa
+cd meine-ipa
+typst watch main.typ
+```
+
+Das legt den Inhalt von `bericht/` im Ordner `meine-ipa/` an und lädt das Paket beim ersten Kompilieren herunter. In der Web-App von [typst.app](https://typst.app) wählt man die Vorlage unter „Start from template“. Die Pfade in diesem README beziehen sich auf das Repository: `bericht/metadaten.typ` ist in einem mit `typst init` angelegten Projekt `metadaten.typ`.
+
+### Aus dem Repository
+
+Wer am Repository arbeitet oder das Layout selbst anpassen will, verknüpft das Repository einmal als lokales Paket. Danach verwenden Typst und Tinymist für `@preview/limmat-ipa:0.1.0` die Dateien in `src/` statt der veröffentlichten Version:
+
+```sh
+scripts/lokal-installieren.sh             # macOS und Linux
+scripts/lokal-installieren.sh --entfernen
+```
+
+Der Bericht lässt sich dann über die Kommandozeile oder in Visual Studio Code erzeugen.
 
 ### Kommandozeile
 
@@ -91,7 +112,7 @@ Für schnelles Arbeiten eignet sich zusätzlich die Live-Vorschau von Tinymist (
 
 ### Vorgehen
 
-1. Repository kopieren bzw. forken.
+1. Projekt mit `typst init` anlegen oder das Repository kopieren bzw. forken.
 2. In `bericht/metadaten.typ` Titel, Personen, Lehrbetrieb, Zeitraum und optional Logo und Akzentfarbe eintragen.
 3. In `bericht/main.typ` die Projektmethode wählen (`iperka`, `scrum` oder `hermes`) und die Ordner der anderen Methoden unter `bericht/kapitel/teil2/` löschen.
 4. Kapitel unter `bericht/kapitel/` ausfüllen. Rote `TODO`-Markierungen zeigen offene Stellen, auch nicht ausgefüllte Pflichtfelder im Arbeitsjournal. Vor der Abgabe darf keine mehr übrig sein: `grep -rn "todo\[" bericht/kapitel`.
@@ -107,33 +128,40 @@ ipa-bericht/
 │   ├── glossar.typ                      # Glossar-Einträge, werden automatisch sortiert
 │   ├── quellen.yml                      # Quellen im Hayagriva-Format
 │   ├── bilder/                          # Abbildungen und Logo
-│   ├── kapitel/
-│   │   ├── teil1/                       # Umfeld und Ablauf
-│   │   │   ├── 01-aufgabenstellung.typ
-│   │   │   ├── 02-projektaufbauorganisation.typ
-│   │   │   ├── 03-vorgehen.typ
-│   │   │   ├── 04-zeitplan.typ
-│   │   │   ├── 05-arbeitsjournal.typ
-│   │   │   └── 06-persoenliches-fazit.typ
-│   │   ├── teil2/                       # Kurzfassung und Projekt je Methode
-│   │   │   ├── kurzfassung.typ
-│   │   │   ├── iperka/                  # Informieren bis Auswerten
-│   │   │   ├── scrum/                   # Vorbereitung, Sprints, Abschluss
-│   │   │   └── hermes/                  # Initialisierung bis Einführung
-│   │   └── anhang/                      # Anhang im Bericht, z. B. Quellcode
-│   │       └── quellcode.typ
-│   └── template/
-│       ├── lib.typ                      # Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
-│       └── components.typ               # Bausteine (Zeitplan, Journal, Tests, ...)
+│   └── kapitel/
+│       ├── teil1/                       # Umfeld und Ablauf
+│       │   ├── 01-aufgabenstellung.typ
+│       │   ├── 02-projektaufbauorganisation.typ
+│       │   ├── 03-vorgehen.typ
+│       │   ├── 04-zeitplan.typ
+│       │   ├── 05-arbeitsjournal.typ
+│       │   └── 06-persoenliches-fazit.typ
+│       ├── teil2/                       # Kurzfassung und Projekt je Methode
+│       │   ├── kurzfassung.typ
+│       │   ├── iperka/                  # Informieren bis Auswerten
+│       │   ├── scrum/                   # Vorbereitung, Sprints, Abschluss
+│       │   └── hermes/                  # Initialisierung bis Einführung
+│       └── anhang/                      # Anhang im Bericht, z. B. Quellcode
+│           └── quellcode.typ
+├── src/                                 # Paket @preview/limmat-ipa
+│   ├── lib.typ                          # Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
+│   └── components.typ                   # Bausteine (Zeitplan, Journal, Tests, ...)
+├── scripts/
+│   ├── lokal-installieren.sh            # Repository als lokales Paket verknüpfen
+│   ├── paket-bauen.sh                   # Paket in einen Klon von typst/packages kopieren
+│   └── version-setzen.sh                # Paketversion in Manifest, Imports und README ändern
 ├── beispiel/                            # Beispiel-PDF und Vorschaubilder
-│   └── erzeugen.sh                      # Erzeugt PDF und Vorschaubilder neu
+│   └── erzeugen.sh                      # Erzeugt PDF, Vorschaubilder und Thumbnail neu
 ├── docs/                                # Referenzdokumente (Kriterienkatalog, QV-Leitfaden, ...)
 ├── .claude/skills/                      # Claude-Code-Skill zum Komprimieren der PDFs in docs/
-├── LICENSE
+├── typst.toml                           # Paketmanifest für Typst Universe
+├── thumbnail.png                        # Vorschau der Vorlage auf Typst Universe
+├── LICENSE                              # MIT
+├── LICENSE-MIT-0                        # MIT-0, für bericht/
 └── README.md
 ```
 
-Alle Pfade in den `.typ`-Dateien sind relativ zur jeweiligen Datei (z. B. `"../../template/lib.typ"`). Absolute Pfade wie `"/template/lib.typ"` werden vermieden, weil sie vom Projekt-Root abhängen: Die CLI verwendet den Ordner der kompilierten Datei, Editoren wie Tinymist oder typst.app oft den Repository-Ordner.
+Die Dateien in `bericht/` importieren das Paket über `@preview/limmat-ipa:0.1.0` und nicht über einen relativen Pfad, weil `typst init` nur den Inhalt von `bericht/` in das neue Projekt kopiert. Untereinander verweisen sie relativ zur jeweiligen Datei (z. B. `"../../metadaten.typ"`). Absolute Pfade wie `"/metadaten.typ"` werden vermieden, weil sie vom Projekt-Root abhängen: Die CLI verwendet den Ordner der kompilierten Datei, Editoren wie Tinymist oder typst.app oft den Repository-Ordner.
 
 Kapitel werden mit `=` geschrieben. Die Vorlage ordnet sie unter Teil 1 bzw. Teil 2 ein und nummeriert sie über beide Teile fortlaufend.
 
@@ -243,6 +271,15 @@ Präsentation und Fachgespräch:
 - [swissictedu/ipa-template](https://github.com/swissictedu/ipa-template): LaTeX-Vorlage für die IPA Applikationsentwicklung im Kanton Zürich, ausgerichtet auf den Kriterienkatalog und QV-Leitfaden 2022 der PK19.
 - [microspiase/ipa-vorlage](https://gitlab.com/microspiase/ipa-vorlage): Typst-Vorlage für die IPA im Kanton Bern (BiVo 2021).
 
+## Veröffentlichung auf Typst Universe
+
+Eine neue Version entsteht so:
+
+1. `scripts/version-setzen.sh <version>` setzt die Version in `typst.toml`, in den Imports unter `bericht/` und in diesem README.
+2. `beispiel/erzeugen.sh` erzeugt Beispiel-PDF, Vorschaubilder und `thumbnail.png` neu.
+3. `scripts/paket-bauen.sh <klon>` kopiert `typst.toml`, `src/`, `bericht/`, `thumbnail.png`, README und Lizenzen nach `<klon>/packages/preview/limmat-ipa/<version>/`, wobei `<klon>` ein Klon von [typst/packages](https://github.com/typst/packages) ist. `docs/`, `beispiel/`, `scripts/` und `.claude/` gehören nicht zum Paket.
+4. Im Klon den Pull Request auf typst/packages öffnen. Veröffentlichte Versionen bleiben unverändert, Korrekturen erscheinen als neue Version.
+
 ## Lizenz
 
-Die Vorlage steht unter der [MIT-Lizenz](LICENSE). Davon ausgenommen sind die Dokumente in [`docs/`](docs/): Sie stammen von ihren jeweiligen Herausgebern (Prüfungskommission 19 bzw. Bildungsdirektion des Kantons Zürich, SBFI, ICT-Berufsbildung Schweiz) und liegen nur zum Nachschlagen im Repository. Für ihre Nutzung gelten die Bedingungen der Herausgeber.
+Das Paket ist unter `MIT AND MIT-0` lizenziert. `src/`, `scripts/` und die übrigen Dateien stehen unter der [MIT-Lizenz](LICENSE). Das Gerüst des Berichts in `bericht/` steht unter der [MIT-0-Lizenz](LICENSE-MIT-0), damit ein damit geschriebener Bericht keinen Lizenzhinweis enthalten muss. Davon ausgenommen sind die Dokumente in [`docs/`](https://github.com/darioglasl/ipa-bericht/tree/main/docs): Sie stammen von ihren jeweiligen Herausgebern (Prüfungskommission 19 bzw. Bildungsdirektion des Kantons Zürich, SBFI, ICT-Berufsbildung Schweiz) und liegen nur zum Nachschlagen im Repository. Für ihre Nutzung gelten die Bedingungen der Herausgeber.

@@ -1,4 +1,4 @@
-#import "../../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // A01.1, A01.2: Projektauftrag analysieren und die Erkenntnisse mit
 // geeigneten Darstellungsmethoden dokumentieren (z. B. Zielstruktur,

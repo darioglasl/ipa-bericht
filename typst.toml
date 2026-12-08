@@ -1,0 +1,17 @@
+[package]
+name = "limmat-ipa"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["Dario Glasl <@darioglasl>"]
+license = "MIT AND MIT-0"
+description = "IPA-Bericht für Informatiker/innen EFZ im Kanton Zürich."
+repository = "https://github.com/darioglasl/ipa-bericht"
+keywords = ["IPA-Bericht", "individuelle praktische Arbeit", "Informatiker EFZ", "Qualifikationsverfahren", "BiVo 2021", "Zürich", "PK19", "IPERKA", "Scrum", "HERMES"]
+categories = ["report"]
+disciplines = ["computer-science", "education"]
+compiler = "0.15.1"
+
+[template]
+path = "bericht"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"

@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // Doc01.1: Quellcode und Ergänzungen wie Richtlinien sind Bestandteil des
 // Anhangs. Längeren Quellcode mit raw(read(...)) einbinden.

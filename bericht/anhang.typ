@@ -3,7 +3,7 @@
 // auf PkOrg hochgeladen.
 // Kompilieren: typst compile anhang.typ
 
-#import "template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 #import "metadaten.typ": metadaten
 
 #show: ipa-anhang.with(..metadaten, dokument: "Benutzerhandbuch")

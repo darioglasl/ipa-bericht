@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // A11: Rollen passend zur Projektmethode identifizieren (A11.1), korrekt und
 // verständlich beschreiben (A11.2) und grafisch darstellen, z. B. als

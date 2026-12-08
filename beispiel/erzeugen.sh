@@ -1,11 +1,22 @@
 #!/usr/bin/env bash
-# Erzeugt das Beispiel-PDF und die Vorschaubilder für das README aus der
-# Vorlage in bericht/. Vom Repository-Root aus ausführen:
+# Erzeugt das Beispiel-PDF, die Vorschaubilder für das README und das
+# Thumbnail für Typst Universe aus der Vorlage in bericht/. Die Vorlage wird
+# dabei gegen das Paket in diesem Repository kompiliert, nicht gegen die
+# veröffentlichte Version.
 #   beispiel/erzeugen.sh
 set -euo pipefail
-cd "$(dirname "$0")/.."
+source "$(dirname "$0")/../scripts/paket-pfad.sh"
+cd "$repo_root"
 
-typst compile bericht/main.typ beispiel/ipa-bericht-beispiel.pdf
+pakete="$(temporaerer_paket_pfad)"
+trap 'rm -rf "$pakete"' EXIT
+kompilieren() { typst compile --package-path "$pakete" "$@"; }
+
+kompilieren bericht/main.typ beispiel/ipa-bericht-beispiel.pdf
+
+# Thumbnail für Typst Universe: Titelseite, lange Kante mindestens 1080 px,
+# höchstens 3 MiB.
+kompilieren bericht/main.typ thumbnail.png --pages 1 --ppi 150
 
 # Seiten für die Vorschau im README. Bei Änderungen an der Vorlage prüfen,
 # ob die Seitennummern noch passen.
@@ -23,6 +34,6 @@ rm -f beispiel/vorschau-*.png
 for eintrag in "${seiten[@]}"; do
   seite=${eintrag%%:*}
   name=${eintrag#*:}
-  typst compile bericht/main.typ "beispiel/vorschau-$name.png" --pages "$((10#$seite))" --ppi 90
+  kompilieren bericht/main.typ "beispiel/vorschau-$name.png" --pages "$((10#$seite))" --ppi 90
 done
-echo "Erzeugt: beispiel/ipa-bericht-beispiel.pdf und $(ls beispiel/vorschau-*.png | wc -l | tr -d ' ') Vorschaubilder"
+echo "Erzeugt: beispiel/ipa-bericht-beispiel.pdf, thumbnail.png und $(ls beispiel/vorschau-*.png | wc -l | tr -d ' ') Vorschaubilder"
