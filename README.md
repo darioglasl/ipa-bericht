@@ -2,6 +2,41 @@
 
 Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Sie setzt die formalen Anforderungen aus dem Katalog der Beurteilungskriterien V1.3 (gültig ab 1.11.2025) und dem QV-Leitfaden der Prüfungskommission 19 um. Die Referenzdokumente liegen in `docs/`.
 
+## Beispiel
+
+[**Beispiel-PDF ansehen**](beispiel/ipa-bericht-beispiel.pdf) – so sieht der Bericht aus, wenn man die Vorlage unverändert kompiliert (IPERKA, Fachrichtung Applikationsentwicklung). Rote `TODO`-Markierungen zeigen die Stellen, die man selbst ausfüllt.
+
+<table>
+  <tr>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-titelblatt.png" alt="Titelblatt"></a></td>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-inhaltsverzeichnis.png" alt="Inhaltsverzeichnis mit Teil 1 und Teil 2"></a></td>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-projektaufbauorganisation.png" alt="Projektaufbauorganisation mit Organigramm und Rollentabelle"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Titelblatt</td>
+    <td align="center">Inhaltsverzeichnis</td>
+    <td align="center">Projektaufbauorganisation</td>
+  </tr>
+  <tr>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-arbeitsjournal.png" alt="Arbeitsjournal mit Tageseinträgen"></a></td>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-bewertungsmatrix.png" alt="Bewertungsmatrix der Lösungsvarianten"></a></td>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-realisieren.png" alt="Realisieren mit Code-Ausschnitt, Parametertabelle und KI-Passage"></a></td>
+  </tr>
+  <tr>
+    <td align="center">Arbeitsjournal</td>
+    <td align="center">Bewertungsmatrix</td>
+    <td align="center">Realisieren</td>
+  </tr>
+  <tr>
+    <td colspan="3"><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-zeitplan.png" alt="Zeitplan im Querformat mit Soll/Ist-Vergleich"></a></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">Zeitplan mit Soll/Ist-Vergleich</td>
+  </tr>
+</table>
+
+Nach Änderungen an der Vorlage werden PDF und Vorschaubilder mit `beispiel/erzeugen.sh` neu erzeugt.
+
 ## Verwendung
 
 Voraussetzung ist [Typst](https://typst.app/docs/), getestet mit Version 0.15.1. Die Vorlage verwendet nur Schriften, die mit Typst ausgeliefert werden.
@@ -23,6 +58,7 @@ typst compile bericht/anhang.typ  # Separates Anhang-PDF (optional)
 
 ```
 docs/                            Referenzdokumente (Kriterienkatalog, QV-Leitfaden, ...)
+beispiel/                        Beispiel-PDF und Vorschaubilder, erzeugt mit erzeugen.sh
 bericht/main.typ                 Einstieg des Berichts
 bericht/anhang.typ               Separates Anhang-PDF, z. B. Benutzerhandbuch
 bericht/metadaten.typ            Angaben zur IPA, von beiden Einstiegen genutzt
