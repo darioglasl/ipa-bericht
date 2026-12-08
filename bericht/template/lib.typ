@@ -54,21 +54,20 @@
   )
   show link: set text(fill: akzentfarbe.darken(10%))
 
-  // Doc5: Tabellen- und Abbildungsbeschriftungen, Tabellen umbrechen über Seiten.
+  // Doc5: Beschriftungen stehen bei allen Abbildungen, Tabellen, Code und
+  // KI-Passagen unter dem Inhalt. Tabellen umbrechen über Seiten.
   set table(stroke: 0.5pt + luma(170), inset: 5pt)
   show table: set par(justify: false)
   show figure: set block(breakable: true)
-  show figure.where(kind: table): set figure.caption(position: top)
-  show figure.where(kind: "code"): set figure.caption(position: top)
-  show figure.where(kind: "code"): set align(left)
+  set figure.caption(position: bottom)
   show figure.caption: set text(size: 0.9em)
-  show figure.where(kind: "ki"): set figure.caption(position: top)
   show figure.where(kind: "ki"): set align(left)
   show figure.where(kind: "ki"): it => {
     set text(size: 0.95em)
     block(width: 100%, {
-      text(size: 0.85em, fill: orange.darken(30%))[*#it.supplement #context it.counter.display()* -- #it.caption.body]
       it.body
+      v(0.3em)
+      text(size: 0.85em, fill: orange.darken(30%))[*#it.supplement #context it.counter.display()* -- #it.caption.body]
     })
   }
 
