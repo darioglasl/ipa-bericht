@@ -30,20 +30,22 @@ Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
     <td align="center">Projektaufbauorganisation</td>
   </tr>
   <tr>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-ki-nutzung.png" alt="Vorgehen mit Hilfsmitteln und Tabelle zur KI-Nutzung"></a></td>
     <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-arbeitsjournal.png" alt="Arbeitsjournal mit Tageseinträgen"></a></td>
     <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-bewertungsmatrix.png" alt="Bewertungsmatrix der Lösungsvarianten"></a></td>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-realisieren.png" alt="Realisieren mit Code-Ausschnitt, Parametertabelle und KI-Passage"></a></td>
   </tr>
   <tr>
+    <td align="center">Hilfsmittel und KI-Nutzung</td>
     <td align="center">Arbeitsjournal</td>
     <td align="center">Bewertungsmatrix</td>
+  </tr>
+  <tr>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-realisieren.png" alt="Realisieren mit Code-Ausschnitt, Parametertabelle und KI-Passage"></a></td>
+    <td colspan="2"><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-zeitplan.png" alt="Zeitplan im Querformat mit Soll/Ist-Vergleich"></a></td>
+  </tr>
+  <tr>
     <td align="center">Realisieren</td>
-  </tr>
-  <tr>
-    <td colspan="3"><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-zeitplan.png" alt="Zeitplan im Querformat mit Soll/Ist-Vergleich"></a></td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center">Zeitplan mit Soll/Ist-Vergleich</td>
+    <td colspan="2" align="center">Zeitplan mit Soll/Ist-Vergleich</td>
   </tr>
 </table>
 
@@ -188,9 +190,15 @@ Es ersetzt eine Datei nur, wenn Seitenzahl und Text erhalten bleiben und sie kle
 
 Der Bericht wird als PDF auf PkOrg hochgeladen. Welche Dateiformate für den Anhang möglich sind, gibt PkOrg beim Upload vor. Bericht und Anhang werden mit „Zwischenspeichern“ gespeichert, danach bestätigt man die selbstständige Ausführung und signiert die Abgabe. Massgebend ist der Zeitpunkt der Signatur: spätestens 18:00 Uhr des letzten IPA-Tages, bei einem Halbtag 13:00 Uhr. Nur zwischengespeicherte Dateien gelten nicht als abgegeben (Leitfaden 3.5).
 
-## Checkliste vor der Abgabe
+## Checkliste
 
-Die Liste ist ein Vorschlag und ersetzt nicht den Abgleich mit dem Kriterienkatalog und dem QV-Leitfaden.
+Die Liste ist ein Vorschlag und ersetzt nicht den Abgleich mit dem Kriterienkatalog und dem QV-Leitfaden. Der Schwerpunkt liegt auf der Abgabe des Berichts, die Punkte vorher und nachher betreffen den Ablauf auf PkOrg.
+
+Vor und während der IPA:
+
+- [ ] Die Arbeit beginnt erst am deklarierten Starttermin und nach der Freigabe auf PkOrg. Fehlt die Freigabe am ersten IPA-Tag, verschiebt sich der Start, und ich melde das sofort in der PkOrg-History (Leitfaden 2.4).
+- [ ] Verzögerungen, z. B. durch Materialprobleme oder Krankheit (mit Arztzeugnis ab dem ersten Tag), melde ich sofort in der PkOrg-History (Leitfaden 2.2).
+- [ ] Zeitplan und Arbeitsjournal sind ab dem ersten Tag nachgeführt. Die Hauptexpertin oder der Hauptexperte prüft sie beim Erstbesuch, spätestens am vierten IPA-Tag (Leitfaden 2.2).
 
 Vorlage und Formales:
 
@@ -208,8 +216,8 @@ Inhalt:
 - [ ] Der Zeitplan zeigt Soll und Ist bis zum letzten Tag (A04, A05).
 - [ ] Fremdcode ist mit `code(quelle:)` deklariert, Vorarbeiten sind im Kapitel „Hilfsmittel und Vorarbeiten“ beschrieben (Leitfaden 3.3).
 - [ ] Der Abschnitt „KI-Nutzung“ nennt pro Werkzeug Zweck, betroffene Kapitel oder Dateien und die Prüfung der Ergebnisse. Wesentliche KI-generierte Teile sind pro Abschnitt mit `ki(...)` oder pro Modul mit `code(quelle:)` gekennzeichnet (Leitfaden 3.3).
-- [ ] Ich kann jeden Teil des Berichts und der Arbeitsergebnisse erklären und begründen, auch KI-generierte (Leitfaden 3.3, Überprüfung der Eigenleistung).
-- [ ] Testbericht (linear) bzw. DoD-Nachweis pro Sprint (agil) ist vollständig (A12).
+- [ ] Ich kann jeden Teil des Berichts und der Arbeitsergebnisse erklären und begründen, auch KI-generierte. Auch im Fachgespräch können Fragen dazu kommen (Leitfaden 3.3 und 5).
+- [ ] Die Testdurchführung folgt dem Vorgehen, das die Aufgabenstellung festhält: Testbericht bei linearem, DoD-Nachweis pro Sprint bei agilem Vorgehen (A12, Leitfaden 2.4).
 - [ ] Das persönliche Fazit enthält die vier verlangten Komponenten (Doc08).
 - [ ] Rechtschreibung und Grammatik sind geprüft, idealerweise von einer zweiten Person (Doc04).
 - [ ] Der Bericht ist gegen die eigenen Kriterien der Aufgabenstellung und den Kriterienkatalog durchgegangen.
@@ -222,6 +230,13 @@ Abgabe auf PkOrg:
 - [ ] Der Upload ist frühzeitig getestet, auch aus dem Firmennetz. Probleme sind spätestens 2 Stunden vor Abgabeschluss schriftlich in der PkOrg-History gemeldet, die vorgesetzte Fachkraft ist informiert.
 - [ ] Bericht und Anhang sind hochgeladen und mit „Zwischenspeichern“ gespeichert, die gespeicherten Dateien sind geöffnet und lesbar.
 - [ ] Die selbstständige Ausführung ist bestätigt und die Abgabe vor 18:00 Uhr (Halbtag 13:00 Uhr) signiert, der Status ist „Eingereicht“ (Leitfaden 3.5).
+
+Präsentation und Fachgespräch:
+
+- [ ] Die Präsentation dauert 10 bis 15 Minuten, die Demonstration 5 bis 10 Minuten (Leitfaden 4, F&P01).
+- [ ] Die Demonstration zeigt das Resultat im Zustand des Abgabetermins, in der Version, die im Bericht dokumentiert ist (Leitfaden 4).
+- [ ] Sollen die vorgesetzte Fachkraft, die Berufsbildnerin oder der Berufsbildner oder eine weitere beteiligte Person dabei sein, ist mein Einverständnis vor der Präsentation in der PkOrg-History festgehalten (Leitfaden 4).
+- [ ] Ton-, Bild- und Videoaufzeichnungen sowie automatische Transkription sind ausgeschaltet. Sie sind auch mit Einverständnis aller nicht erlaubt (Leitfaden 4).
 
 ## Andere Vorlagen
 
