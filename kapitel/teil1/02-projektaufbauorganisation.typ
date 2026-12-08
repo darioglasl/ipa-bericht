@@ -1,0 +1,45 @@
+#import "/template/lib.typ": *
+
+// A11: Rollen passend zur Projektmethode identifizieren (A11.2), prägnant
+// beschreiben (A11.3) und die Abhängigkeiten darstellen (A11.4).
+
+= Projektaufbauorganisation
+
+Die Rollen ergeben sich aus dem Qualifikationsverfahren und der gewählten Projektmethode. @fig-organigramm zeigt die Beziehungen zwischen den Rollen, @tab-rollen beschreibt Aufgaben und Verantwortung.
+
+#organigramm(
+  (
+    (([Hauptexpert/in], [Name]), ([Nebenexpert/in], [Name])),
+    (([Vorgesetzte Fachkraft], [Name]),),
+    (([Kandidat/in], [Name]),),
+  ),
+  caption: [Projektaufbauorganisation der IPA],
+) <fig-organigramm>
+
+#rollen-tabelle(
+  (
+    (
+      rolle: [Kandidat/in],
+      person: [Name],
+      aufgaben: [Plant und führt die IPA selbstständig durch, dokumentiert sie im IPA-Bericht und präsentiert das Resultat.],
+    ),
+    (
+      rolle: [Vorgesetzte Fachkraft (VF)],
+      person: [Name],
+      aufgaben: [Formuliert die Aufgabenstellung, begleitet die IPA fachlich, führt Beobachtungsprotokolle und bewertet Produkt und Bericht.],
+    ),
+    (
+      rolle: [Hauptexpert/in (HEX)],
+      person: [Name],
+      aufgaben: [Verantwortlich für die korrekte Durchführung, legt die Termine fest, leitet das Fachgespräch und erarbeitet den Notenvorschlag.],
+    ),
+    (
+      rolle: [Nebenexpert/in (NEX)],
+      person: [Name],
+      aufgaben: [Nimmt an Präsentation, Demonstration und Fachgespräch teil, protokolliert detailliert und wirkt beim Notenvorschlag mit.],
+    ),
+  ),
+  caption: [Rollen, Aufgaben und Verantwortung],
+) <tab-rollen>
+
+#todo[Rollen aus der gewählten Projektmethode ergänzen, z. B. Product Owner bei Scrum oder Auftraggeber/in bei HERMES, sowie weitere beteiligte Personen (Ansprechpersonen, Kundschaft).]

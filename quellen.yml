@@ -1,0 +1,24 @@
+# Quellenverzeichnis (Doc3.4) im Hayagriva-Format:
+# https://github.com/typst/hayagriva/blob/main/docs/file-format.md
+# Im Text zitieren mit @schluessel, z. B. @kriterienkatalog.
+# Auch verwendete interne Betriebsdokumente und Richtlinien aufführen (Leitfaden 3.2).
+
+kriterienkatalog:
+  type: report
+  title: Kriterienkatalog Qualifikationsverfahren Informatiker/in EFZ BiVo 2021
+  publisher: ICT-Berufsbildung Schweiz
+  date: 2024-05-01
+  edition: V1.2
+
+qv-leitfaden:
+  type: report
+  title: QV-Leitfaden für Informatikerinnen und Informatiker – Individuelle Praktische Arbeit
+  publisher: Prüfungskommission 19, Informatikberufe Kanton Zürich
+  date: 2025
+
+typst-docs:
+  type: web
+  title: Typst Documentation
+  url:
+    value: https://typst.app/docs/
+    date: 2026-12-08
