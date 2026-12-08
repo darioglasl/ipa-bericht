@@ -6,31 +6,37 @@ Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiV
 
 Voraussetzung ist [Typst](https://typst.app/docs/), getestet mit Version 0.15.1. Die Vorlage verwendet nur Schriften, die mit Typst ausgeliefert werden.
 
+Alle Dateien des Berichts liegen im Ordner `bericht/`. Befehle vom Repository-Root aus:
+
 ```sh
-typst watch main.typ      # Bericht laufend neu erzeugen
-typst compile main.typ    # IPA-Bericht als PDF
-typst compile anhang.typ  # Separates Anhang-PDF (optional)
+typst watch bericht/main.typ      # Bericht laufend neu erzeugen
+typst compile bericht/main.typ    # IPA-Bericht als PDF (bericht/main.pdf)
+typst compile bericht/anhang.typ  # Separates Anhang-PDF (optional)
 ```
 
 1. Repository kopieren bzw. forken.
-2. In `metadaten.typ` Titel, Personen, Lehrbetrieb, Zeitraum und optional Logo und Akzentfarbe eintragen.
-3. In `main.typ` die Projektmethode wählen (`iperka`, `scrum` oder `hermes`) und die Ordner der anderen Methoden unter `kapitel/teil2/` löschen.
-4. Kapitel unter `kapitel/` ausfüllen. Rote `TODO`-Markierungen zeigen offene Stellen, auch nicht ausgefüllte Pflichtfelder im Arbeitsjournal. Vor der Abgabe darf keine mehr übrig sein: `grep -rn "todo\[" kapitel`.
+2. In `bericht/metadaten.typ` Titel, Personen, Lehrbetrieb, Zeitraum und optional Logo und Akzentfarbe eintragen.
+3. In `bericht/main.typ` die Projektmethode wählen (`iperka`, `scrum` oder `hermes`) und die Ordner der anderen Methoden unter `bericht/kapitel/teil2/` löschen.
+4. Kapitel unter `bericht/kapitel/` ausfüllen. Rote `TODO`-Markierungen zeigen offene Stellen, auch nicht ausgefüllte Pflichtfelder im Arbeitsjournal. Vor der Abgabe darf keine mehr übrig sein: `grep -rn "todo\[" bericht/kapitel`.
 
 ## Struktur
 
 ```
-main.typ                 Einstieg des Berichts
-anhang.typ               Separates Anhang-PDF, z. B. Benutzerhandbuch
-metadaten.typ            Angaben zur IPA, von beiden Einstiegen genutzt
-glossar.typ              Glossar-Einträge, werden automatisch sortiert
-quellen.yml              Quellen im Hayagriva-Format
-kapitel/teil1/           Umfeld und Ablauf
-kapitel/teil2/           Kurzfassung und Projekt je Methode
-kapitel/anhang/          Anhang im Bericht, z. B. Quellcode
-template/lib.typ         Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
-template/components.typ  Bausteine (Zeitplan, Journal, Tests, ...)
+docs/                            Referenzdokumente (Kriterienkatalog, QV-Leitfaden, ...)
+bericht/main.typ                 Einstieg des Berichts
+bericht/anhang.typ               Separates Anhang-PDF, z. B. Benutzerhandbuch
+bericht/metadaten.typ            Angaben zur IPA, von beiden Einstiegen genutzt
+bericht/glossar.typ              Glossar-Einträge, werden automatisch sortiert
+bericht/quellen.yml              Quellen im Hayagriva-Format
+bericht/bilder/                  Abbildungen und Logo
+bericht/kapitel/teil1/           Umfeld und Ablauf
+bericht/kapitel/teil2/           Kurzfassung und Projekt je Methode
+bericht/kapitel/anhang/          Anhang im Bericht, z. B. Quellcode
+bericht/template/lib.typ         Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
+bericht/template/components.typ  Bausteine (Zeitplan, Journal, Tests, ...)
 ```
+
+Absolute Pfade in Typst (z. B. `"/template/lib.typ"` oder `image("/bilder/logo.png")`) beziehen sich auf den Ordner `bericht/`, weil Typst den Ordner der kompilierten Datei als Projekt-Root verwendet.
 
 Kapitel werden mit `=` geschrieben. Die Vorlage ordnet sie unter Teil 1 bzw. Teil 2 ein und nummeriert sie über beide Teile fortlaufend.
 
