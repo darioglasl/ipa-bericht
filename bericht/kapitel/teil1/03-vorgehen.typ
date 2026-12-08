@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // A01.3, A01.4: Passende Projektmethode, Wahl nachvollziehbar und
 // schriftlich begründet. Die Auftragsanalyse (A01.1, A01.2) steht in Teil 2. Teil 2 folgt der hier gewählten Methode (Doc01.3).

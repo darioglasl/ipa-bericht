@@ -1,4 +1,4 @@
-#import "../../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // Leitfaden 3.2.2: Varianten aufzeigen und Entscheide begründen.
 

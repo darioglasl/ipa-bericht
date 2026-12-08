@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // Doc06: Teil von Teil 2, Kerninformationen (weder mehr noch weniger), max. eine
 // A4-Seite, keine Grafik, 3–4 Abschnitte, auf die Zielgruppe ausgerichtet,

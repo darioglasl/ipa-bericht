@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // Doc08: Herausforderungen, Lernerfahrung, Entwicklungsperspektiven (was beim
 // nächsten ähnlichen Projekt besser oder anders gemacht wird) und Beurteilung

@@ -1,4 +1,4 @@
-#import "../../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // A05.4: Nicht erreichte Ziele, Korrekturmassnahmen und Nacharbeiten.
 // A12.2: Verbesserungspotential und Nacharbeiten identifizieren oder

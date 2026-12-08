@@ -1,7 +1,7 @@
 // IPA-Bericht – Einstiegsdokument.
 // Kompilieren: typst compile main.typ  (oder: typst watch main.typ)
 
-#import "template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 #import "metadaten.typ": metadaten
 #import "glossar.typ": glossar-eintraege
 

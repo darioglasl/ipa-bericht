@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 
 // Die Aufgabenstellung wird wörtlich aus PkOrg übernommen. Ergänzungen und
 // Präzisierungen gehören in Teil 2 (Leitfaden 3.2.2, A01).

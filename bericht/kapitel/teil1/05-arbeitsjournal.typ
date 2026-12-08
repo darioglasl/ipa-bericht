@@ -1,4 +1,4 @@
-#import "../../template/lib.typ": *
+#import "@preview/limmat-ipa:0.1.0": *
 #import "../../metadaten.typ": metadaten
 
 // Leitfaden 3.2.1: tägliche Notizen mit Datum, 3 bis max. 10 Seiten, keine
