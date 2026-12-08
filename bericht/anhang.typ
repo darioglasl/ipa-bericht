@@ -1,6 +1,6 @@
-// Separates Anhang-PDF (Leitfaden 3.2): Dokumente, die vom Projekt her separat
+// Separates Anhang-PDF (Leitfaden 3.2.2): Dokumente, die vom Projekt her separat
 // abgegeben würden, z. B. ein Benutzerhandbuch. Wird zusammen mit dem Bericht
-// auf PKOrg hochgeladen.
+// auf PkOrg hochgeladen.
 // Kompilieren: typst compile anhang.typ
 
 #import "template/lib.typ": *

@@ -1,7 +1,7 @@
 #import "../../template/lib.typ": *
 
-// Die Aufgabenstellung wird wörtlich aus PKOrg übernommen. Ergänzungen und
-// Präzisierungen gehören in Teil 2 (Leitfaden 2.3, A01).
+// Die Aufgabenstellung wird wörtlich aus PkOrg übernommen. Ergänzungen und
+// Präzisierungen gehören in Teil 2 (Leitfaden 3.2.2, A01).
 
 = Aufgabenstellung
 
@@ -9,31 +9,31 @@ Die folgende Aufgabenstellung entspricht dem Stand in @pkorg, wie sie von der Va
 
 == Titel der Arbeit
 
-#todo[Titel aus PKOrg übernehmen.]
+#todo[Titel aus PkOrg übernehmen.]
 
 == Ausgangslage
 
-#todo[Ausgangslage aus PKOrg übernehmen.]
+#todo[Ausgangslage aus PkOrg übernehmen.]
 
 == Detaillierte Aufgabenstellung
 
-#todo[Detaillierte Aufgabenstellung aus PKOrg übernehmen.]
+#todo[Detaillierte Aufgabenstellung aus PkOrg übernehmen.]
 
 == Mittel und Methoden
 
-#todo[Mittel und Methoden aus PKOrg übernehmen.]
+#todo[Mittel und Methoden aus PkOrg übernehmen.]
 
 == Vorkenntnisse
 
-#todo[Vorkenntnisse aus PKOrg übernehmen.]
+#todo[Vorkenntnisse aus PkOrg übernehmen.]
 
 == Vorarbeiten
 
-#todo[Vorarbeiten aus PKOrg übernehmen.]
+#todo[Vorarbeiten aus PkOrg übernehmen.]
 
 == Neue Lerninhalte
 
-#todo[Neue Lerninhalte aus PKOrg übernehmen.]
+#todo[Neue Lerninhalte aus PkOrg übernehmen.]
 
 == Bewertungskriterien
 

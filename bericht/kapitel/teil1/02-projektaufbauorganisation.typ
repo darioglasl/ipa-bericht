@@ -33,7 +33,7 @@ Die Rollen ergeben sich aus dem Qualifikationsverfahren und der gewählten Proje
     (
       rolle: [Hauptexpert/in (HEX)],
       person: [Name],
-      aufgaben: [Verantwortlich für die korrekte Durchführung, legt die Termine fest, leitet das Fachgespräch und erarbeitet den Notenvorschlag.],
+      aufgaben: [Prüft die Aufgabenstellung, ist verantwortlich für die korrekte Durchführung, legt die Termine fest und erfasst sie auf PkOrg, leitet das Fachgespräch und erarbeitet den Notenvorschlag.],
     ),
     (
       rolle: [Nebenexpert/in (NEX)],

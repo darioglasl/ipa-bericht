@@ -2,8 +2,8 @@
 //
 // Grundlagen:
 //   - Katalog der Beurteilungskriterien IPA Informatiker/in EFZ BiVo 2021,
-//     V1.3, gültig ab 1.11.2025 (Doc01–Doc08, A01, A04, A05, A10–A12)
-//   - QV-Leitfaden IPA der Prüfungskommission 19, Kapitel 3
+//     V1.4, gültig ab 1.11.2026 (Doc01–Doc08, A01, A04, A05, A10–A12)
+//   - QV-Leitfaden IPA der Prüfungskommission 19, Version 2027.4, Kapitel 3
 
 #import "components.typ": *
 
@@ -148,7 +148,7 @@
 
 /// Vorlage für den IPA-Bericht.
 ///
-/// - `titel`, `untertitel`: Titel der Arbeit gemäss Aufgabenstellung in PKOrg.
+/// - `titel`, `untertitel`: Titel der Arbeit gemäss Aufgabenstellung in PkOrg.
 /// - `kandidat`, `vf`, `hex`, `nex`, `bb`: Dictionaries mit `name` und optional `email`.
 /// - `fachrichtung`: "Applikationsentwicklung" oder "Plattformentwicklung".
 /// - `firma`: Dictionary mit `name`, optional `adresse` und `logo` (z. B. `image("bilder/logo.png")`).
@@ -310,7 +310,7 @@
   body
 }
 
-/// Vorlage für ein separates Anhang-PDF (Leitfaden 3.2: Dokumente, die im
+/// Vorlage für ein separates Anhang-PDF (Leitfaden 3.2.2: Dokumente, die im
 /// Projekt separat abgegeben würden, z. B. Benutzerhandbuch).
 #let ipa-anhang(
   titel: "",

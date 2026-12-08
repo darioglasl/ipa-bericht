@@ -12,7 +12,7 @@
 // Die Ordner der nicht gewählten Methoden können gelöscht werden.
 #let methode = "iperka"
 
-// --- Teil 1: Umfeld und Ablauf (Leitfaden 3.2) ------------------------------
+// --- Teil 1: Umfeld und Ablauf (Leitfaden 3.2.1) ----------------------------
 #teil(1, [Umfeld und Ablauf])
 
 #include "kapitel/teil1/01-aufgabenstellung.typ"
@@ -22,7 +22,7 @@
 #include "kapitel/teil1/05-arbeitsjournal.typ"
 #include "kapitel/teil1/06-persoenliches-fazit.typ"
 
-// --- Teil 2: Projekt (Leitfaden 3.2) ----------------------------------------
+// --- Teil 2: Projekt (Leitfaden 3.2.2) --------------------------------------
 #teil(2, [Projekt])
 
 #include "kapitel/teil2/kurzfassung.typ"

@@ -13,6 +13,7 @@ seiten=(
   "01:titelblatt"
   "02:inhaltsverzeichnis"
   "06:projektaufbauorganisation"
+  "07:ki-nutzung"
   "08:zeitplan"
   "10:arbeitsjournal"
   "20:bewertungsmatrix"

@@ -2,7 +2,7 @@
 // Anhang-PDF) gemeinsam verwendet.
 
 #let metadaten = (
-  // Titel gemäss Aufgabenstellung in PKOrg.
+  // Titel gemäss Aufgabenstellung in PkOrg.
   titel: "Titel der IPA gemäss Aufgabenstellung",
   untertitel: "Optionaler Untertitel",
   kandidat: (name: "Vorname Nachname", email: "vorname.nachname@firma.ch"),

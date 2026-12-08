@@ -1,6 +1,6 @@
 #import "../../../template/lib.typ": *
 
-// Leitfaden 3.2: Varianten aufzeigen und Entscheide begründen.
+// Leitfaden 3.2.2: Varianten aufzeigen und Entscheide begründen.
 
 = Entscheiden
 

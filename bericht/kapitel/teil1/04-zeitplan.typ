@@ -3,7 +3,7 @@
 
 // A04: Zeitplan in Teil 1, übersichtlich, nach Projektmethode strukturiert,
 // Zeitachse mit Datum und vernünftiger Granularität, IPA-Zeitvorgabe korrekt.
-// A05.2: Soll/Ist-Vergleich. Leitfaden 3.2: max. 2 Seiten, 2- oder 4-h-Raster.
+// A05.2: Soll/Ist-Vergleich. Leitfaden 3.2.1: max. 2 Seiten, 2- oder 4-h-Raster.
 
 // IPA-Tage ab Startdatum. Schultage und Feiertage in `ausser` eintragen,
 // Wochenenden werden automatisch übersprungen.

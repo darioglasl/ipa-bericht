@@ -1,6 +1,18 @@
 # IPA-Bericht – Typst-Vorlage (Kanton Zürich)
 
-Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Sie setzt die formalen Anforderungen aus dem Katalog der Beurteilungskriterien V1.3 (gültig ab 1.11.2025) und dem QV-Leitfaden der Prüfungskommission 19 um. Die Referenzdokumente liegen in `docs/`.
+> [!IMPORTANT]
+> Diese Vorlage ist ein privates Projekt und keine offizielle Vorlage der Prüfungskommission 19, des Kantons Zürich oder von ICT-Berufsbildung Schweiz. Ich übernehme keine Verantwortung für die Richtigkeit, Vollständigkeit oder Aktualität der Vorlage und der Angaben in diesem README. Wer die Vorlage verwendet, ist selbst dafür verantwortlich, dass der Bericht die geltenden Vorgaben erfüllt. Massgebend sind immer die offiziellen Dokumente in der jeweils gültigen Fassung und die Anweisungen der Expertinnen und Experten.
+
+Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Die offiziellen Informationen und die aktuellen Dokumente stellt die Prüfungskommission 19 auf ihrer Seite [Informatiker/in EFZ](https://www.pk19.ch/informatiker-in-efz-api/) bereit.
+
+Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
+
+- [Katalog der Beurteilungskriterien für die IPA, Version 1.4 (gültig ab 1.11.2026)](docs/Kriterienkatalog_QV_BiVO2021_DE_v14.pdf)
+- [QV-Leitfaden für Informatikerinnen und Informatiker, Version 2027.4, Prüfungskommission 19](docs/QV_Leitfaden_INF_2027v4.pdf)
+- [Informationsveranstaltung QV 2026 IPA, Version 4.12.2025](docs/Info_QV2026_20251204.pdf)
+- [Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung](docs/Informatiker-EFZ_Ausfuehrungsbestimmungen_QV.pdf)
+- [Verordnung des SBFI über die berufliche Grundbildung Informatiker/in EFZ (BiVo 2021)](docs/Informatiker-EFZ_BiVo21.pdf)
+- [Bildungsplan Informatiker/in EFZ](docs/Bildungsplan_Informatikerin21.pdf)
 
 ## Beispiel
 
@@ -18,20 +30,22 @@ Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiV
     <td align="center">Projektaufbauorganisation</td>
   </tr>
   <tr>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-ki-nutzung.png" alt="Vorgehen mit Hilfsmitteln und Tabelle zur KI-Nutzung"></a></td>
     <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-arbeitsjournal.png" alt="Arbeitsjournal mit Tageseinträgen"></a></td>
     <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-bewertungsmatrix.png" alt="Bewertungsmatrix der Lösungsvarianten"></a></td>
-    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-realisieren.png" alt="Realisieren mit Code-Ausschnitt, Parametertabelle und KI-Passage"></a></td>
   </tr>
   <tr>
+    <td align="center">Hilfsmittel und KI-Nutzung</td>
     <td align="center">Arbeitsjournal</td>
     <td align="center">Bewertungsmatrix</td>
+  </tr>
+  <tr>
+    <td><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-realisieren.png" alt="Realisieren mit Code-Ausschnitt, Parametertabelle und KI-Passage"></a></td>
+    <td colspan="2"><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-zeitplan.png" alt="Zeitplan im Querformat mit Soll/Ist-Vergleich"></a></td>
+  </tr>
+  <tr>
     <td align="center">Realisieren</td>
-  </tr>
-  <tr>
-    <td colspan="3"><a href="beispiel/ipa-bericht-beispiel.pdf"><img src="beispiel/vorschau-zeitplan.png" alt="Zeitplan im Querformat mit Soll/Ist-Vergleich"></a></td>
-  </tr>
-  <tr>
-    <td colspan="3" align="center">Zeitplan mit Soll/Ist-Vergleich</td>
+    <td colspan="2" align="center">Zeitplan mit Soll/Ist-Vergleich</td>
   </tr>
 </table>
 
@@ -85,19 +99,38 @@ Für schnelles Arbeiten eignet sich zusätzlich die Live-Vorschau von Tinymist (
 ## Struktur
 
 ```
-docs/                            Referenzdokumente (Kriterienkatalog, QV-Leitfaden, ...)
-beispiel/                        Beispiel-PDF und Vorschaubilder, erzeugt mit erzeugen.sh
-bericht/main.typ                 Einstieg des Berichts
-bericht/anhang.typ               Separates Anhang-PDF, z. B. Benutzerhandbuch
-bericht/metadaten.typ            Angaben zur IPA, von beiden Einstiegen genutzt
-bericht/glossar.typ              Glossar-Einträge, werden automatisch sortiert
-bericht/quellen.yml              Quellen im Hayagriva-Format
-bericht/bilder/                  Abbildungen und Logo
-bericht/kapitel/teil1/           Umfeld und Ablauf
-bericht/kapitel/teil2/           Kurzfassung und Projekt je Methode
-bericht/kapitel/anhang/          Anhang im Bericht, z. B. Quellcode
-bericht/template/lib.typ         Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
-bericht/template/components.typ  Bausteine (Zeitplan, Journal, Tests, ...)
+ipa-bericht/
+├── bericht/
+│   ├── main.typ                         # Einstieg des Berichts
+│   ├── anhang.typ                       # Separates Anhang-PDF, z. B. Benutzerhandbuch
+│   ├── metadaten.typ                    # Angaben zur IPA, von beiden Einstiegen genutzt
+│   ├── glossar.typ                      # Glossar-Einträge, werden automatisch sortiert
+│   ├── quellen.yml                      # Quellen im Hayagriva-Format
+│   ├── bilder/                          # Abbildungen und Logo
+│   ├── kapitel/
+│   │   ├── teil1/                       # Umfeld und Ablauf
+│   │   │   ├── 01-aufgabenstellung.typ
+│   │   │   ├── 02-projektaufbauorganisation.typ
+│   │   │   ├── 03-vorgehen.typ
+│   │   │   ├── 04-zeitplan.typ
+│   │   │   ├── 05-arbeitsjournal.typ
+│   │   │   └── 06-persoenliches-fazit.typ
+│   │   ├── teil2/                       # Kurzfassung und Projekt je Methode
+│   │   │   ├── kurzfassung.typ
+│   │   │   ├── iperka/                  # Informieren bis Auswerten
+│   │   │   ├── scrum/                   # Vorbereitung, Sprints, Abschluss
+│   │   │   └── hermes/                  # Initialisierung bis Einführung
+│   │   └── anhang/                      # Anhang im Bericht, z. B. Quellcode
+│   │       └── quellcode.typ
+│   └── template/
+│       ├── lib.typ                      # Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
+│       └── components.typ               # Bausteine (Zeitplan, Journal, Tests, ...)
+├── beispiel/                            # Beispiel-PDF und Vorschaubilder
+│   └── erzeugen.sh                      # Erzeugt PDF und Vorschaubilder neu
+├── docs/                                # Referenzdokumente (Kriterienkatalog, QV-Leitfaden, ...)
+├── .claude/skills/                      # Claude-Code-Skill zum Komprimieren der PDFs in docs/
+├── LICENSE
+└── README.md
 ```
 
 Alle Pfade in den `.typ`-Dateien sind relativ zur jeweiligen Datei (z. B. `"../../template/lib.typ"`). Absolute Pfade wie `"/template/lib.typ"` werden vermieden, weil sie vom Projekt-Root abhängen: Die CLI verwendet den Ordner der kompilierten Datei, Editoren wie Tinymist oder typst.app oft den Repository-Ordner.
@@ -110,7 +143,7 @@ Kapitel werden mit `=` geschrieben. Die Vorlage ordnet sie unter Teil 1 bzw. Tei
 |---|---|
 | `zeitplan(tage:, raster:, aktivitaeten:)` | Gantt-Tabelle mit Soll/Ist im 2- oder 4-h-Raster und Stundensummen. Mit `bild:` wird stattdessen ein extern erstellter Zeitplan eingebunden. |
 | `ipa-tage(start, ausser:)` | IPA-Tage ab Startdatum ohne Wochenenden und ohne die angegebenen Schul- oder Feiertage. |
-| `journaltag(tag:, datum:, ...)` | Tageseintrag im Arbeitsjournal mit den Pflichtfeldern aus Leitfaden 3.2 und Doc07, optional `besprechungen` (A10) und `reflexion`. |
+| `journaltag(tag:, datum:, ...)` | Tageseintrag im Arbeitsjournal mit den Pflichtfeldern aus Leitfaden 3.2.1 und Doc07, optional `besprechungen` (A10) und `reflexion`. |
 | `organigramm(...)`, `rollen-tabelle(...)` | Projektaufbauorganisation. |
 | `kurzfassung((titel, inhalt), ...)` | Kurzfassung. Markiert mehr als eine Seite, weniger als 3 oder mehr als 4 Abschnitte sowie Grafiken. |
 | `bewertungsmatrix(kriterien:, varianten:)` | Gewichtete Bewertung von Lösungsvarianten, die beste Variante wird hervorgehoben. |
@@ -139,7 +172,7 @@ Auf einen Glossar-Eintrag verweist man mit `@schluessel`, zitiert wird ebenfalls
 | A10 Interaktion im Projektteam | Feld `besprechungen` im Arbeitsjournal |
 | A11 Projektaufbauorganisation | `organigramm` (grafische Darstellung) und `rollen-tabelle` in Teil 1 |
 | A12 Testdurchführung | Linear (IPERKA, HERMES): Testinfrastruktur, Testszenarien mit erwarteten Ergebnissen, Testfälle und Testbericht. Agil (Scrum): Definition of Done und `dod-nachweis` pro Sprint. Beide: Verbesserungspotential und Nacharbeiten |
-| Leitfaden 3.3 Quellen, KI | `code(quelle:)`, `ki(...)`, Kapitel „Hilfsmittel und Vorarbeiten“ |
+| Leitfaden 3.3 Quellen, KI | `code(quelle:)`, `ki(...)`, Kapitel „Hilfsmittel und Vorarbeiten“ mit Abschnitt „KI-Nutzung“ (Werkzeug, Zweck, betroffene Kapitel oder Dateien, Prüfung der Ergebnisse) |
 
 Den Inhalt kann die Vorlage nicht prüfen, zum Beispiel Doc04 (schriftliche Brillanz) oder ob Entscheide begründet sind. Die Kommentare in den Kapiteldateien nennen jeweils die Kriterien, die für den Abschnitt gelten.
 
@@ -155,4 +188,61 @@ Es ersetzt eine Datei nur, wenn Seitenzahl und Text erhalten bleiben und sie kle
 
 ## Abgabe
 
-Der Bericht wird als PDF auf PKOrg hochgeladen, ein allfälliger Anhang als einzelnes zusätzliches PDF oder ZIP. Abgabeschluss ist um 18:00 Uhr des letzten IPA-Tages, bei einem Halbtag um 13:00 Uhr (Leitfaden 3.5).
+Der Bericht wird als PDF auf PkOrg hochgeladen. Welche Dateiformate für den Anhang möglich sind, gibt PkOrg beim Upload vor. Bericht und Anhang werden mit „Zwischenspeichern“ gespeichert, danach bestätigt man die selbstständige Ausführung und signiert die Abgabe. Massgebend ist der Zeitpunkt der Signatur: spätestens 18:00 Uhr des letzten IPA-Tages, bei einem Halbtag 13:00 Uhr. Nur zwischengespeicherte Dateien gelten nicht als abgegeben (Leitfaden 3.5).
+
+## Checkliste
+
+Die Liste ist ein Vorschlag und ersetzt nicht den Abgleich mit dem Kriterienkatalog und dem QV-Leitfaden. Der Schwerpunkt liegt auf der Abgabe des Berichts, die Punkte vorher und nachher betreffen den Ablauf auf PkOrg.
+
+Vor und während der IPA:
+
+- [ ] Die Arbeit beginnt erst am deklarierten Starttermin und nach der Freigabe auf PkOrg. Fehlt die Freigabe am ersten IPA-Tag, verschiebt sich der Start, und ich melde das sofort in der PkOrg-History (Leitfaden 2.4).
+- [ ] Verzögerungen, z. B. durch Materialprobleme oder Krankheit (mit Arztzeugnis ab dem ersten Tag), melde ich sofort in der PkOrg-History (Leitfaden 2.2).
+- [ ] Zeitplan und Arbeitsjournal sind ab dem ersten Tag nachgeführt. Die Hauptexpertin oder der Hauptexperte prüft sie beim Erstbesuch, spätestens am vierten IPA-Tag (Leitfaden 2.2).
+
+Vorlage und Formales:
+
+- [ ] `bericht/metadaten.typ` ist vollständig: Titel, Personen, Lehrbetrieb, Zeitraum.
+- [ ] Nur die gewählte Projektmethode ist in `bericht/main.typ` eingebunden, die Ordner der anderen Methoden sind gelöscht.
+- [ ] `grep -rn "todo\[" bericht/kapitel` findet nichts mehr, und es ist kein `bild-platzhalter` übrig.
+- [ ] Der Bericht kompiliert ohne Warnungen.
+- [ ] Alle Abbildungen und Tabellen haben eine Beschriftung, Text ist nicht als Screenshot eingefügt (Doc03.5, Doc05).
+- [ ] Das Glossar erklärt die IPA-spezifischen Begriffe, keine allgemein bekannten Informatikbegriffe. Alle Quellen, auch interne Betriebsdokumente und Richtlinien, stehen in `bericht/quellen.yml` (Leitfaden 3.2).
+
+Inhalt:
+
+- [ ] Die Kurzfassung hat höchstens eine Seite, 3 bis 4 Abschnitte und keine Grafiken (Doc06).
+- [ ] Das Arbeitsjournal hat für jeden IPA-Tag einen Eintrag mit allen Pflichtfeldern, inklusive Hilfestellungen und KI-Nutzung (Doc07).
+- [ ] Der Zeitplan zeigt Soll und Ist bis zum letzten Tag (A04, A05).
+- [ ] Fremdcode ist mit `code(quelle:)` deklariert, Vorarbeiten sind im Kapitel „Hilfsmittel und Vorarbeiten“ beschrieben (Leitfaden 3.3).
+- [ ] Der Abschnitt „KI-Nutzung“ nennt pro Werkzeug Zweck, betroffene Kapitel oder Dateien und die Prüfung der Ergebnisse. Wesentliche KI-generierte Teile sind pro Abschnitt mit `ki(...)` oder pro Modul mit `code(quelle:)` gekennzeichnet (Leitfaden 3.3).
+- [ ] Ich kann jeden Teil des Berichts und der Arbeitsergebnisse erklären und begründen, auch KI-generierte. Auch im Fachgespräch können Fragen dazu kommen (Leitfaden 3.3 und 5).
+- [ ] Die Testdurchführung folgt dem Vorgehen, das die Aufgabenstellung festhält: Testbericht bei linearem, DoD-Nachweis pro Sprint bei agilem Vorgehen (A12, Leitfaden 2.4).
+- [ ] Das persönliche Fazit enthält die vier verlangten Komponenten (Doc08).
+- [ ] Rechtschreibung und Grammatik sind geprüft, idealerweise von einer zweiten Person (Doc04).
+- [ ] Der Bericht ist gegen die eigenen Kriterien der Aufgabenstellung und den Kriterienkatalog durchgegangen.
+
+Abgabe auf PkOrg:
+
+- [ ] Das finale PDF ist exportiert und durchgesehen: Kopf- und Fusszeile, Seitenzahlen, Verzeichnisse, Querformatseiten.
+- [ ] Der Anhang liegt in einem Format vor, das PkOrg beim Upload zulässt.
+- [ ] Die Telefonnummer der Hauptexpertin oder des Hauptexperten ist aus PkOrg („Beteiligte Personen“) notiert.
+- [ ] Der Upload ist frühzeitig getestet, auch aus dem Firmennetz. Probleme sind spätestens 2 Stunden vor Abgabeschluss schriftlich in der PkOrg-History gemeldet, die vorgesetzte Fachkraft ist informiert.
+- [ ] Bericht und Anhang sind hochgeladen und mit „Zwischenspeichern“ gespeichert, die gespeicherten Dateien sind geöffnet und lesbar.
+- [ ] Die selbstständige Ausführung ist bestätigt und die Abgabe vor 18:00 Uhr (Halbtag 13:00 Uhr) signiert, der Status ist „Eingereicht“ (Leitfaden 3.5).
+
+Präsentation und Fachgespräch:
+
+- [ ] Die Präsentation dauert 10 bis 15 Minuten, die Demonstration 5 bis 10 Minuten (Leitfaden 4, F&P01).
+- [ ] Die Demonstration zeigt das Resultat im Zustand des Abgabetermins, in der Version, die im Bericht dokumentiert ist (Leitfaden 4).
+- [ ] Sollen die vorgesetzte Fachkraft, die Berufsbildnerin oder der Berufsbildner oder eine weitere beteiligte Person dabei sein, ist mein Einverständnis vor der Präsentation in der PkOrg-History festgehalten (Leitfaden 4).
+- [ ] Ton-, Bild- und Videoaufzeichnungen sowie automatische Transkription sind ausgeschaltet. Sie sind auch mit Einverständnis aller nicht erlaubt (Leitfaden 4).
+
+## Andere Vorlagen
+
+- [swissictedu/ipa-template](https://github.com/swissictedu/ipa-template): LaTeX-Vorlage für die IPA Applikationsentwicklung im Kanton Zürich, ausgerichtet auf den Kriterienkatalog und QV-Leitfaden 2022 der PK19.
+- [microspiase/ipa-vorlage](https://gitlab.com/microspiase/ipa-vorlage): Typst-Vorlage für die IPA im Kanton Bern (BiVo 2021).
+
+## Lizenz
+
+Die Vorlage steht unter der [MIT-Lizenz](LICENSE). Davon ausgenommen sind die Dokumente in [`docs/`](docs/): Sie stammen von ihren jeweiligen Herausgebern (Prüfungskommission 19 bzw. Bildungsdirektion des Kantons Zürich, SBFI, ICT-Berufsbildung Schweiz) und liegen nur zum Nachschlagen im Repository. Für ihre Nutzung gelten die Bedingungen der Herausgeber.
