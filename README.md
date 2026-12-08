@@ -39,15 +39,43 @@ Nach Änderungen an der Vorlage werden PDF und Vorschaubilder mit `beispiel/erze
 
 ## Verwendung
 
-Voraussetzung ist [Typst](https://typst.app/docs/), getestet mit Version 0.15.1. Die Vorlage verwendet nur Schriften, die mit Typst ausgeliefert werden.
+Die Vorlage ist mit [Typst](https://typst.app/docs/) 0.15.1 und Tinymist 0.15.14 getestet. Sie verwendet nur Schriften, die mit Typst ausgeliefert werden.
 
-Alle Dateien des Berichts liegen im Ordner `bericht/`. Befehle vom Repository-Root aus:
+Alle Dateien des Berichts liegen im Ordner `bericht/`. Der Bericht lässt sich über die Kommandozeile oder in Visual Studio Code erzeugen.
+
+### Kommandozeile
+
+Befehle vom Repository-Root aus:
 
 ```sh
 typst watch bericht/main.typ      # Bericht laufend neu erzeugen
 typst compile bericht/main.typ    # IPA-Bericht als PDF (bericht/main.pdf)
 typst compile bericht/anhang.typ  # Separates Anhang-PDF (optional)
 ```
+
+### Visual Studio Code mit Tinymist und vscode-pdf
+
+Benötigt werden zwei Erweiterungen:
+
+- [Tinymist](https://marketplace.visualstudio.com/items?itemName=myriad-dreamin.tinymist) (`myriad-dreamin.tinymist`) für Syntaxhervorhebung, Autovervollständigung, Fehlermeldungen, Live-Vorschau und PDF-Export. Tinymist bringt einen eigenen Typst-Compiler mit, die Typst-CLI ist dafür nicht nötig.
+- [vscode-pdf](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf) (`tomoki1207.pdf`), um das erzeugte PDF direkt in VS Code anzuzeigen.
+
+Einrichtung:
+
+1. Repository-Ordner in VS Code öffnen.
+2. `bericht/main.typ` öffnen und in der Befehlspalette (`Cmd`/`Ctrl` + `Shift` + `P`) „Typst: Pin the Main File to the Currently Open Document“ ausführen. Dann kompiliert Tinymist immer den ganzen Bericht, auch wenn gerade eine Kapiteldatei offen ist. Ohne diesen Schritt behandelt Tinymist jede geöffnete Datei als eigenes Dokument und meldet in Kapiteldateien Fehler, etwa zu Verweisen auf andere Kapitel.
+3. PDF-Export beim Speichern einschalten, in den Einstellungen unter „Tinymist: Export PDF“ oder in `.vscode/settings.json`:
+   ```json
+   {
+     "tinymist.exportPdf": "onSave"
+   }
+   ```
+   Das PDF landet neben der Hauptdatei in `bericht/main.pdf` und wird von Git ignoriert.
+4. `bericht/main.pdf` in VS Code öffnen. vscode-pdf zeigt es an und lädt es nach jedem Speichern neu. Die Ansicht lässt sich neben den Editor ziehen.
+
+Für schnelles Arbeiten eignet sich zusätzlich die Live-Vorschau von Tinymist („Typst Preview: Preview Opened File“ oder das Vorschau-Symbol oben rechts im Editor). Sie aktualisiert sich beim Tippen, und ein Klick in die Vorschau springt an die passende Stelle im Quelltext. Für die Abgabe zählt das exportierte PDF.
+
+### Vorgehen
 
 1. Repository kopieren bzw. forken.
 2. In `bericht/metadaten.typ` Titel, Personen, Lehrbetrieb, Zeitraum und optional Logo und Akzentfarbe eintragen.
