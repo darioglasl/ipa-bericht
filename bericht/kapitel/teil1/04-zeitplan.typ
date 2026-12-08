@@ -1,5 +1,5 @@
-#import "/template/lib.typ": *
-#import "/metadaten.typ": metadaten
+#import "../../template/lib.typ": *
+#import "../../metadaten.typ": metadaten
 
 // A4: Zeitplan in Teil 1, übersichtlich, nach Projektmethode strukturiert,
 // Zeitachse mit Datum und vernünftiger Granularität, IPA-Zeitvorgabe korrekt.
@@ -43,7 +43,7 @@ Der Zeitplan ist nach den Phasen der Projektmethode gegliedert. Pro Aktivität z
     (meilenstein: "Abgabe IPA-Bericht", soll: "10.2", ist: "10.2"),
   ),
   // Alternative: extern erstellten Zeitplan einbinden.
-  // bild: image("/bilder/zeitplan.png", width: 100%),
+  // bild: image("../../bilder/zeitplan.png", width: 100%),
   caption: [Zeitplan mit Soll/Ist-Vergleich],
 ) <fig-zeitplan>
 

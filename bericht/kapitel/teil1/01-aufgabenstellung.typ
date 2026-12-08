@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../template/lib.typ": *
 
 // Die Aufgabenstellung wird wörtlich aus PKOrg übernommen. Ergänzungen und
 // Präzisierungen gehören in Teil 2 (Leitfaden 2.3, A1).

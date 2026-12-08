@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../template/lib.typ": *
 
 // Doc1.1: Quellcode und Ergänzungen wie Richtlinien sind Bestandteil des
 // Anhangs. Längeren Quellcode mit raw(read(...)) einbinden.
@@ -7,4 +7,6 @@
 
 #todo[Relevanten Quellcode einbinden, z. B.:]
 
-// #raw(read("/src/main.py"), lang: "python", block: true)
+// Pfade sind relativ zu dieser Datei. Dateien ausserhalb von bericht/ kann
+// Typst nur lesen, wenn das Repository als Root gilt (typst compile --root .).
+// #raw(read("../../../src/main.py"), lang: "python", block: true)

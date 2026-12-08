@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../template/lib.typ": *
 
 // A1: Auftragsanalyse und Wahl der Projektmethode, nachvollziehbar und
 // schriftlich begründet. Teil 2 folgt der hier gewählten Methode (Doc1.3).

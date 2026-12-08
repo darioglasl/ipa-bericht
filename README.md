@@ -36,7 +36,7 @@ bericht/template/lib.typ         Layout, Titelblatt, Teile, Kurzfassung, Verzeic
 bericht/template/components.typ  Bausteine (Zeitplan, Journal, Tests, ...)
 ```
 
-Absolute Pfade in Typst (z. B. `"/template/lib.typ"` oder `image("/bilder/logo.png")`) beziehen sich auf den Ordner `bericht/`, weil Typst den Ordner der kompilierten Datei als Projekt-Root verwendet.
+Alle Pfade in den `.typ`-Dateien sind relativ zur jeweiligen Datei (z. B. `"../../template/lib.typ"`). Absolute Pfade wie `"/template/lib.typ"` werden vermieden, weil sie vom Projekt-Root abhängen: Die CLI verwendet den Ordner der kompilierten Datei, Editoren wie Tinymist oder typst.app oft den Repository-Ordner.
 
 Kapitel werden mit `=` geschrieben. Die Vorlage ordnet sie unter Teil 1 bzw. Teil 2 ein und nummeriert sie über beide Teile fortlaufend.
 

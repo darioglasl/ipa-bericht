@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../../template/lib.typ": *
 
 // Leitfaden 3.2: System-Beschreibung, gewählte Parameter, Schlüsselstellen von
 // Scripts und Programmen mit Erklärungen, aussagekräftige Screenshots

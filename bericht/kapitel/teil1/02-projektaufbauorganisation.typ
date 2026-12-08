@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../template/lib.typ": *
 
 // A11: Rollen passend zur Projektmethode identifizieren (A11.2), prägnant
 // beschreiben (A11.3) und die Abhängigkeiten darstellen (A11.4).

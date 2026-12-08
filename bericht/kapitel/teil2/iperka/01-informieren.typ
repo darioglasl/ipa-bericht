@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../../template/lib.typ": *
 
 // A1: Auftragsanalyse. A2: Informations-Recherche (fehlende Informationen
 // systematisch recherchieren, keine allgemein bekannten Sachverhalte

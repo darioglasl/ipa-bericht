@@ -1,5 +1,5 @@
-#import "/template/lib.typ": *
-#import "/metadaten.typ": metadaten
+#import "../../template/lib.typ": *
+#import "../../metadaten.typ": metadaten
 
 // Leitfaden 3.2: tägliche Notizen mit Datum, 3 bis max. 10 Seiten, keine
 // Minutenabrechnung. Doc7: individuelle Tagesberichte, alle Aktivitäten,

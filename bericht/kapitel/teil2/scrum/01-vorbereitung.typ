@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../../template/lib.typ": *
 
 = Vorbereitung
 

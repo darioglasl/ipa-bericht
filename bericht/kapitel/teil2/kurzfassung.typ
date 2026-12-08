@@ -1,4 +1,4 @@
-#import "/template/lib.typ": *
+#import "../../template/lib.typ": *
 
 // Doc6: Teil von Teil 2, Kerninformationen (weder mehr noch weniger), max. eine
 // A4-Seite, keine Grafik, 3–4 Abschnitte, auf die Zielgruppe ausgerichtet,
