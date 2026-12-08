@@ -3,10 +3,12 @@
 > [!IMPORTANT]
 > Diese Vorlage ist ein privates Projekt und keine offizielle Vorlage der Prüfungskommission 19, des Kantons Zürich oder von ICT-Berufsbildung Schweiz. Ich übernehme keine Verantwortung für die Richtigkeit, Vollständigkeit oder Aktualität der Vorlage und der Angaben in diesem README. Wer die Vorlage verwendet, ist selbst dafür verantwortlich, dass der Bericht die geltenden Vorgaben erfüllt. Massgebend sind immer die offiziellen Dokumente in der jeweils gültigen Fassung und die Anweisungen der Expertinnen und Experten.
 
-Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Sie baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
+Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Die offiziellen Informationen und die aktuellen Dokumente stellt die Prüfungskommission 19 auf ihrer Seite [Informatiker/in EFZ](https://www.pk19.ch/informatiker-in-efz-api/) bereit.
 
-- [Katalog der Beurteilungskriterien für die IPA, V1.3 (gültig ab 1.11.2025)](docs/Kriterienkatalog_QV_BiVO2021_DE-20251025.pdf)
-- [QV-Leitfaden 2026 für Informatikerinnen und Informatiker, Prüfungskommission 19](docs/INF_QV-Leitfaden_2026.pdf)
+Die Vorlage baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
+
+- [Katalog der Beurteilungskriterien für die IPA, Version 1.4 (gültig ab 1.11.2026)](docs/Kriterienkatalog_QV_BiVO2021_DE_v14.pdf)
+- [QV-Leitfaden für Informatikerinnen und Informatiker, Version 2027.4, Prüfungskommission 19](docs/QV_Leitfaden_INF_2027v4.pdf)
 - [Informationsveranstaltung QV 2026 IPA, Version 4.12.2025](docs/Info_QV2026_20251204.pdf)
 - [Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung](docs/Informatiker-EFZ_Ausfuehrungsbestimmungen_QV.pdf)
 - [Verordnung des SBFI über die berufliche Grundbildung Informatiker/in EFZ (BiVo 2021)](docs/Informatiker-EFZ_BiVo21.pdf)
