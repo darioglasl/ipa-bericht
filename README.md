@@ -1,6 +1,16 @@
 # IPA-Bericht – Typst-Vorlage (Kanton Zürich)
 
-Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Sie setzt die formalen Anforderungen aus dem Katalog der Beurteilungskriterien V1.3 (gültig ab 1.11.2025) und dem QV-Leitfaden der Prüfungskommission 19 um. Die Referenzdokumente liegen in `docs/`.
+> [!IMPORTANT]
+> Diese Vorlage ist ein privates Projekt und keine offizielle Vorlage der Prüfungskommission 19, des Kantons Zürich oder von ICT-Berufsbildung Schweiz. Ich übernehme keine Verantwortung für die Richtigkeit, Vollständigkeit oder Aktualität der Vorlage und der Angaben in diesem README. Wer die Vorlage verwendet, ist selbst dafür verantwortlich, dass der Bericht die geltenden Vorgaben erfüllt. Massgebend sind immer die offiziellen Dokumente in der jeweils gültigen Fassung und die Anweisungen der Expertinnen und Experten.
+
+Vorlage für den IPA-Bericht im Qualifikationsverfahren Informatiker/in EFZ (BiVo 2021) im Kanton Zürich. Sie baut auf folgenden Dokumenten auf, die in [`docs/`](docs/) liegen:
+
+- [Katalog der Beurteilungskriterien für die IPA, V1.3 (gültig ab 1.11.2025)](docs/Kriterienkatalog_QV_BiVO2021_DE-20251025.pdf)
+- [QV-Leitfaden 2026 für Informatikerinnen und Informatiker, Prüfungskommission 19](docs/INF_QV-Leitfaden_2026.pdf)
+- [Informationsveranstaltung QV 2026 IPA, Version 4.12.2025](docs/Info_QV2026_20251204.pdf)
+- [Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung](docs/Informatiker-EFZ_Ausfuehrungsbestimmungen_QV.pdf)
+- [Verordnung des SBFI über die berufliche Grundbildung Informatiker/in EFZ (BiVo 2021)](docs/Informatiker-EFZ_BiVo21.pdf)
+- [Bildungsplan Informatiker/in EFZ](docs/Bildungsplan_Informatikerin21.pdf)
 
 ## Beispiel
 
@@ -85,19 +95,38 @@ Für schnelles Arbeiten eignet sich zusätzlich die Live-Vorschau von Tinymist (
 ## Struktur
 
 ```
-docs/                            Referenzdokumente (Kriterienkatalog, QV-Leitfaden, ...)
-beispiel/                        Beispiel-PDF und Vorschaubilder, erzeugt mit erzeugen.sh
-bericht/main.typ                 Einstieg des Berichts
-bericht/anhang.typ               Separates Anhang-PDF, z. B. Benutzerhandbuch
-bericht/metadaten.typ            Angaben zur IPA, von beiden Einstiegen genutzt
-bericht/glossar.typ              Glossar-Einträge, werden automatisch sortiert
-bericht/quellen.yml              Quellen im Hayagriva-Format
-bericht/bilder/                  Abbildungen und Logo
-bericht/kapitel/teil1/           Umfeld und Ablauf
-bericht/kapitel/teil2/           Kurzfassung und Projekt je Methode
-bericht/kapitel/anhang/          Anhang im Bericht, z. B. Quellcode
-bericht/template/lib.typ         Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
-bericht/template/components.typ  Bausteine (Zeitplan, Journal, Tests, ...)
+ipa-bericht/
+├── bericht/
+│   ├── main.typ                         # Einstieg des Berichts
+│   ├── anhang.typ                       # Separates Anhang-PDF, z. B. Benutzerhandbuch
+│   ├── metadaten.typ                    # Angaben zur IPA, von beiden Einstiegen genutzt
+│   ├── glossar.typ                      # Glossar-Einträge, werden automatisch sortiert
+│   ├── quellen.yml                      # Quellen im Hayagriva-Format
+│   ├── bilder/                          # Abbildungen und Logo
+│   ├── kapitel/
+│   │   ├── teil1/                       # Umfeld und Ablauf
+│   │   │   ├── 01-aufgabenstellung.typ
+│   │   │   ├── 02-projektaufbauorganisation.typ
+│   │   │   ├── 03-vorgehen.typ
+│   │   │   ├── 04-zeitplan.typ
+│   │   │   ├── 05-arbeitsjournal.typ
+│   │   │   └── 06-persoenliches-fazit.typ
+│   │   ├── teil2/                       # Kurzfassung und Projekt je Methode
+│   │   │   ├── kurzfassung.typ
+│   │   │   ├── iperka/                  # Informieren bis Auswerten
+│   │   │   ├── scrum/                   # Vorbereitung, Sprints, Abschluss
+│   │   │   └── hermes/                  # Initialisierung bis Einführung
+│   │   └── anhang/                      # Anhang im Bericht, z. B. Quellcode
+│   │       └── quellcode.typ
+│   └── template/
+│       ├── lib.typ                      # Layout, Titelblatt, Teile, Kurzfassung, Verzeichnisse
+│       └── components.typ               # Bausteine (Zeitplan, Journal, Tests, ...)
+├── beispiel/                            # Beispiel-PDF und Vorschaubilder
+│   └── erzeugen.sh                      # Erzeugt PDF und Vorschaubilder neu
+├── docs/                                # Referenzdokumente (Kriterienkatalog, QV-Leitfaden, ...)
+├── .claude/skills/                      # Claude-Code-Skill zum Komprimieren der PDFs in docs/
+├── LICENSE
+└── README.md
 ```
 
 Alle Pfade in den `.typ`-Dateien sind relativ zur jeweiligen Datei (z. B. `"../../template/lib.typ"`). Absolute Pfade wie `"/template/lib.typ"` werden vermieden, weil sie vom Projekt-Root abhängen: Die CLI verwendet den Ordner der kompilierten Datei, Editoren wie Tinymist oder typst.app oft den Repository-Ordner.
@@ -156,3 +185,44 @@ Es ersetzt eine Datei nur, wenn Seitenzahl und Text erhalten bleiben und sie kle
 ## Abgabe
 
 Der Bericht wird als PDF auf PKOrg hochgeladen, ein allfälliger Anhang als einzelnes zusätzliches PDF oder ZIP. Abgabeschluss ist um 18:00 Uhr des letzten IPA-Tages, bei einem Halbtag um 13:00 Uhr (Leitfaden 3.5).
+
+## Checkliste vor der Abgabe
+
+Die Liste ist ein Vorschlag und ersetzt nicht den Abgleich mit dem Kriterienkatalog und dem QV-Leitfaden.
+
+Vorlage und Formales:
+
+- [ ] `bericht/metadaten.typ` ist vollständig: Titel, Personen, Lehrbetrieb, Zeitraum.
+- [ ] Nur die gewählte Projektmethode ist in `bericht/main.typ` eingebunden, die Ordner der anderen Methoden sind gelöscht.
+- [ ] `grep -rn "todo\[" bericht/kapitel` findet nichts mehr, und es ist kein `bild-platzhalter` übrig.
+- [ ] Der Bericht kompiliert ohne Warnungen.
+- [ ] Alle Abbildungen und Tabellen haben eine Beschriftung, Text ist nicht als Screenshot eingefügt (Doc03.5, Doc05).
+- [ ] Alle verwendeten Fachbegriffe stehen im Glossar, alle Quellen in `bericht/quellen.yml`.
+
+Inhalt:
+
+- [ ] Die Kurzfassung hat höchstens eine Seite, 3 bis 4 Abschnitte und keine Grafiken (Doc06).
+- [ ] Das Arbeitsjournal hat für jeden IPA-Tag einen Eintrag mit allen Pflichtfeldern, inklusive Hilfestellungen und KI-Nutzung (Doc07).
+- [ ] Der Zeitplan zeigt Soll und Ist bis zum letzten Tag (A04, A05).
+- [ ] Fremdcode ist mit `code(quelle:)` deklariert, KI-generierte Passagen sind mit `ki(...)` markiert, Vorarbeiten sind im Kapitel „Hilfsmittel und Vorarbeiten“ beschrieben (Leitfaden 3.3).
+- [ ] Testbericht (linear) bzw. DoD-Nachweis pro Sprint (agil) ist vollständig (A12).
+- [ ] Das persönliche Fazit enthält die vier verlangten Komponenten (Doc08).
+- [ ] Rechtschreibung und Grammatik sind geprüft, idealerweise von einer zweiten Person (Doc04).
+- [ ] Der Bericht ist gegen die eigenen Kriterien der Aufgabenstellung und den Kriterienkatalog durchgegangen.
+
+Abgabe auf PKOrg:
+
+- [ ] Das finale PDF ist exportiert und durchgesehen: Kopf- und Fusszeile, Seitenzahlen, Verzeichnisse, Querformatseiten.
+- [ ] Der Anhang ist ein einzelnes PDF oder ZIP.
+- [ ] Der Upload ist frühzeitig getestet, Probleme sind spätestens 2 Stunden vor Abgabeschluss der Hauptexpertin oder dem Hauptexperten gemeldet.
+- [ ] Bericht und Anhang sind vor 18:00 Uhr (Halbtag 13:00 Uhr) vollständig hochgeladen, und die hochgeladenen Dateien sind geöffnet und lesbar.
+- [ ] Das Ende der IPA ist in PKOrg mit dem dafür vorgesehenen Häkchen bestätigt (Leitfaden 3.5).
+
+## Andere Vorlagen
+
+- [swissictedu/ipa-template](https://github.com/swissictedu/ipa-template): LaTeX-Vorlage für die IPA Applikationsentwicklung im Kanton Zürich, ausgerichtet auf den Kriterienkatalog und QV-Leitfaden 2022 der PK19.
+- [microspiase/ipa-vorlage](https://gitlab.com/microspiase/ipa-vorlage): Typst-Vorlage für die IPA im Kanton Bern (BiVo 2021).
+
+## Lizenz
+
+Die Vorlage steht unter der [MIT-Lizenz](LICENSE). Davon ausgenommen sind die Dokumente in [`docs/`](docs/): Sie stammen von ihren jeweiligen Herausgebern (Prüfungskommission 19 bzw. Bildungsdirektion des Kantons Zürich, SBFI, ICT-Berufsbildung Schweiz) und liegen nur zum Nachschlagen im Repository. Für ihre Nutzung gelten die Bedingungen der Herausgeber.
